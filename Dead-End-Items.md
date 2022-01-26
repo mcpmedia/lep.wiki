@@ -1,0 +1,29 @@
+Saddle
+
+Assumed Recipe
+
+Nautilus Shell
+
+Seashells, mostly composed of calcium carbonate, becomes a source of the same fertilizer derived from bones.
+
+Enchanted Book
+
+Can be ripped apart to remove its enchantment, losing leather in the process.
+Easy: Can be converted back into an unenchanted book
+
+Boat(s)
+2 Planks
+Can be disassembled into wooden planks, 
+
+Armor Stand
+2 Sticks
+Can be disassembled into sticks
+
+Bucket
+2 Iron Ingots
+
+Eye of Ender
+1 Ender Pearl
+
+Minecart
+3 Iron Ingots

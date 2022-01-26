@@ -27,3 +27,9 @@ Eye of Ender
 
 Minecart
 3 Iron Ingots
+
+Horse Armor
+1 Material
+
+Feather
+1 Bonemeal

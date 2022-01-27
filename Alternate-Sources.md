@@ -1,45 +1,105 @@
 # Dead-End Items
 ### Saddle
-` 'A' =C> 3×'X'`
+```
+[A] => 3 × [X]
+```
+`[A] Saddle`
+`[X] Leather`
 
-Nautilus Shell
+_Assumed to be made out of leather, can be torn apart for retrieval._
+### Nautilus Shell
+```
+[A] => 3 × [X]
+```
+`[A] Nautilus Shell`
+`[X] Bonemeal`
 
-Seashells, mostly composed of calcium carbonate, becomes a source of the same fertilizer derived from bones.
+_Seashells, mostly composed of calcium carbonate, shall be a source of the same fertilizer derived from bones._
+### Enchanted Book 
+```
+[A] => 3 × [X]
+```
+`[A] Enchanted Book`
+`[X] Paper`
 
-Enchanted Book/Book 
+_Can be ripped apart to remove its enchantment, losing leather in the process, especially useful for those with curses._
+### Eye of Ender
+```
+[A] => [X]
+```
+`[A] Eye of Ender`
+`[X] Ender Pearl`
 
-Can be ripped apart to remove its enchantment, losing leather in the process.
-
-Boat(s)
-2 Planks
-Can be disassembled into wooden planks, 
-
-Armor Stand
-2 Sticks
-Can be disassembled into sticks
-
-Bucket
-2 Iron Ingots
-
-Eye of Ender
-1 Ender Pearl
-
-Minecart
-3 Iron Ingots
-
-Horse Armor
-1 Material
-
-Feather
-1 Bonemeal
-
-Reversals
-Stripped Log + Stick -> Log
-
-Fence/Gate -> 2 Sticks
-
-TNT -> 3 Gunpowder
-
-Anvil -S> 24/16/8 Iron Ingots
-
-8 Material Carpet -> Material
+_Could be deactivated once eyes of ender are no longer needed._
+### Feather
+```
+[A] => [X]
+```
+`[A] Feather`
+`[X] Bonemeal`
+# Disassembly / Reverse Crafting
+### Enchanted Book 
+```
+[A] => 4 × [X]
+```
+`[A] Boat (of variety)`
+`[X] Stick`
+### Armor Stand
+```
+[A] => 2 × [X]
+```
+`[A] Armor Stand`
+`[X] Stick`
+### Minecart
+```
+[A] => 3 × [X]
+```
+`[A] Minecart`
+`[X] Iron Ingots`
+### Horse Armor
+```
+[A] => 3 × [X]
+```
+`[A] Horse Armor (of variety)`
+`[X] (Material of respective variety)`
+### Stripped Log*
+```
+[A] + [B] => [X]
+```
+`[A] Stripped Log (of variety)`
+`[B] Stick`
+`[X] Log (of respective variety)`
+### Fences
+```
+[A] => 2 × [X]
+```
+`[A] Fence / Fence Gate (of variety)`
+`[X] Stick`
+### TNT
+```
+[A] => 3 × [X]
+```
+`[A] TNT`
+`[X] Gunpowder`
+### Anvil
+```
+[A] S> 24 × [X]
+```
+`[A] Anvil`
+`[X] Iron Ingot`
+```
+[A] S> 16 × [X]
+```
+`[A] Damaged Anvil`
+`[X] Iron Ingot`
+```
+[A] S> 8 × [X]
+```
+`[A] Very Damaged Anvil`
+`[X] Iron Ingot`
+### Carpets
+```
+8 × [A] => [X]
+```
+`[A] Carpet (of variety)`
+`[X] (Material)`

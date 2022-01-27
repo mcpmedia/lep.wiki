@@ -39,3 +39,5 @@ Stripped Log + Stick -> Log
 Fence/Gate -> 2 Sticks
 
 TNT -> 3 Gunpowder
+
+Anvil -S> 24/16/8 Iron Ingots

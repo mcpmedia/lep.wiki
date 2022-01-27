@@ -6,3 +6,6 @@ Stone + Redstone -> 4 Button
 
 Dead Bush -> 4 Sticks
 Vine -> 2 Sticks
+
+3 Material -> 4/1 Stairs
+2 Material -> 4/1 Slab

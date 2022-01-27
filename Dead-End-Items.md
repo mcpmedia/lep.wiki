@@ -9,7 +9,6 @@ Seashells, mostly composed of calcium carbonate, becomes a source of the same fe
 Enchanted Book/Book 
 
 Can be ripped apart to remove its enchantment, losing leather in the process.
-Easy: Can be converted back into an unenchanted book
 
 Boat(s)
 2 Planks
@@ -36,3 +35,5 @@ Feather
 
 Reversals
 Stripped Log + Stick -> Log
+
+TNT -> 4 Gunpowder

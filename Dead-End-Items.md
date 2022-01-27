@@ -36,6 +36,6 @@ Feather
 Reversals
 Stripped Log + Stick -> Log
 
-Fence -> 2 Sticks
+Fence/Gate -> 2 Sticks
 
 TNT -> 3 Gunpowder

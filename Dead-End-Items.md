@@ -36,4 +36,4 @@ Feather
 Reversals
 Stripped Log + Stick -> Log
 
-TNT -> 4 Gunpowder
+TNT -> 3 Gunpowder

@@ -9,4 +9,6 @@ Compromises
 Log -S> Coal
 Charcoal -> Coal
 
+Ladder -> 7 Sticks
+
 Copper Block of any Oxidation -> 9 Copper Ingots

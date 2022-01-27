@@ -5,3 +5,4 @@ Stone + Redstone -> 4 Button
 2 Material + Redstone -> 2 Pressure Plates
 
 Dead Bush -> 4 Sticks
+Vine -> 2 Sticks

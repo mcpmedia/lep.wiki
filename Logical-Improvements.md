@@ -2,5 +2,6 @@ Leather for Bundles
 
 Plank + Redstone -> 4 Wooden Button
 Stone + Redstone -> 4 Button
+2 Material + Redstone -> 2 Pressure Plates
 
 Dead Bush -> 4 Sticks

@@ -33,3 +33,6 @@ Horse Armor
 
 Feather
 1 Bonemeal
+
+Reversals
+Stripped Log + Stick -> Log

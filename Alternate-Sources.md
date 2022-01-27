@@ -37,7 +37,7 @@ _Could be deactivated once eyes of ender are no longer needed._
 ```
 `[A] Feather`
 `[X] Bonemeal`
-# Disassembly / Reverse Crafting
+# Disassembly
 ### Enchanted Book 
 ```
 [A] => 4 × [X]

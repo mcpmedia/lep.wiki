@@ -1,5 +1,6 @@
 # Pre-Compost Work
-__
+_Converts theoretically compostable items into moss for composting._
+
 Desirable Food Stuffs
 Steak
 Baked Potato

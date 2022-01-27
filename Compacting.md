@@ -7,4 +7,6 @@ Snow Layer
 8 -> Snow Block
 Compromises
 Log -S> Coal
-Charcoal -> Coal 
+Charcoal -> Coal
+
+Copper Block of any Oxidation -> 9 Copper Ingots

@@ -9,6 +9,8 @@ Compromises
 Log -S> Coal
 Charcoal -> Coal
 
+Chiseed/Pillar/Bricks/Quartz Block -> 4 Nether Quartz
+
 Ladder -> 7 Sticks
 
 Copper Block of any Oxidation -> 9 Copper Ingots

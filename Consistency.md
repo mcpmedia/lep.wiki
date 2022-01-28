@@ -1,9 +1,10 @@
 # Tiles
 ## Layers / Carpets
+### Carpets / Layers
 ```
-[A][A][A] => 9 × [X]
+[A][A] => 6 × [X]
 ```
-`[A] Moss Block / Wool (of variety) / Snow Block`
+`[A] Moss Block / Snow Block / Wool (of variety)`
 `[X] Carpet / Layer (of respective variety)`
 ## Doors / Trapdoors
 ### Trapdoors

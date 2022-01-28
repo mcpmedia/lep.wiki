@@ -54,7 +54,16 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 ```
 `[A] Dispenser`
 `[X] Dropper`
-# Convenience
+# Others
+## Realism
+### Sugar
+```
+[C] =S> 2 * [Sr]
+```
+`[C] Sugar Cane`
+`[S] Sugar`
+
+_Crushed sugar cane is boiled and crystalized to become cane sugar, this also prevents accidental crafting._
 ## Repairing
 ### Stripped Log*
 ```

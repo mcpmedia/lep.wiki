@@ -1,30 +1,4 @@
-# Utilities
-## Materials
-### Leather
-```
-2 × [A] => [X]
-```
-`[A] Rabbit Hides`
-`[X] Leather`
-### Eye of Ender
-```
-[A] => [X]
-```
-`[A] Eye of Ender`
-`[X] Ender Pearl`
-
-_Could be deactivated once eyes of ender are no longer needed._
-## Tools
-### Bundle
-```
-[A][B][A]
-[B]   [B] => [X]
-[B][B][B]
-```
-`[A] String`
-`[B] Leather`
-`[X] Bundle`
-## Trapdoors, Panes and Bars
+# Tiles
 ### Trapdoors
 ```
 [A][A][A]
@@ -60,8 +34,7 @@ _Could be deactivated once eyes of ender are no longer needed._
 `[A] Bamboo`
 `[X] Stick`
 
-# Building Materials
-## Blocks
+# Blocks
 ### Prismarine
 ```
 [A][A]
@@ -114,7 +87,7 @@ _There is no reason for the methodologies of dark prismarine to be different fro
 `[X] Slab (of respective variety)`
 
 _See [Compacting: Compacted Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#compacted-crafting) for additional recipes._
-## Layers / Carpets
+# Layers / Carpets
 ```
 [A][A][A] => 9 × [X]
 ```

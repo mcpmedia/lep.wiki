@@ -1,4 +1,4 @@
-# Scaling
+# Options
 ### Ice
 ```
 [I][I]

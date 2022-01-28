@@ -1,4 +1,4 @@
-# Lossless Compacting
+# Compacting Options
 ### Ice
 ```
 [A][A]
@@ -13,48 +13,13 @@
 `[A] Packed Ice`
 `[X] Blue Ice`
 
-Blue Ice <-> 4 Packed Ice <-> 16 Ice
-
-# Compacted Crafting
-Snowball
-2 -> Snow Layer
-
-Compromises
-Log -S> Coal
-Charcoal -> Coal
-
-# Retrieval
-
-Snow Layer / Moss Carpet / Wool Carpet
-8 -> Material
-
-Chiseled/Pillar/Bricks/Quartz Block -> 4 Nether Quartz
-
-2 Material -> Slabs
-3 Material -> Stairs
-### Brick
-```
-[A] => 4 × [X]
-```
-`[A] Brick Block`
-`[X] Brick`
-
-# Adjustments
-### Coal
-
-```
-[A] =S> [X]
-```
-`[A] Log / Hyphae (of variety)`
-`[X] Coal`
-
-_With the interchangeable use of coal and charcoal, this shall be done to facilitate compaction._
-### Copper
+_The benefits of upgraded versions do not justify for the materials required, and the compaction options are already sufficient._
+### Nether Wart
 ```
 [A] => 9 × [X]
 ```
-`[A] Copper Block (of variety)`
-`[X] Copper Ingot`
+`[A] Nether Wart Block`
+`[X] Nether Wart`
 ### String
 ```
 9 × [A] => [X]
@@ -74,3 +39,79 @@ _With the interchangeable use of coal and charcoal, this shall be done to facili
 ```
 `[A] Wool (of variety)`
 `[X] String`
+
+# Retrieval Options
+### Brick
+```
+[A] <=> 4 × [X]
+```
+`[A] Brick Block`
+`[X] Brick`
+### Clay
+```
+[A] <=> 4 × [X]
+```
+`[A] Clay Block`
+`[X] Clay`
+### Quartz
+```
+[A] <=> 4 × [X]
+```
+`[A] Quartz Block / Quartz Pillar / Chiseled Quartz Block / Quartz Brick Block / Smooth Quartz Block`
+`[X] Nether Quartz`
+```
+[A] <=> 3 × [X]
+```
+`[A] Quartz Stairs`
+`[X] Nether Quartz`
+```
+[A] <=> 2 × [X]
+```
+`[A] Quartz Slab`
+`[X] Nether Quartz`
+### Layers / Carpets
+```
+8 × [A] <=> [X]
+```
+`[A] Snow Layer`
+`[X] Snow Block`
+```
+8 × [A] <=> [X]
+```
+`[A] Wool Carpets (of variety)`
+`[X] Wool Block (of respective variety)`
+### Brick
+```
+[A] => 4 × [X]
+```
+`[A] Brick Block`
+`[X] Brick`
+### Copper
+```
+[A] => 9 × [X]
+```
+`[A] Copper Block (of variety)`
+`[X] Copper Ingot`
+# Compacted Crafting
+### Stairs
+```
+[A]         [A]
+[A][A] / [A][A] => [X]
+```
+`[A] Brick (of variety) / Nether Quartz / Nether Brick / Popped Chorus Fruit / Prismarine Shard`
+`[X] Stairs (of respective variety)`
+```
+[A]         [A]
+[A][A] / [A][A] => 4 × [X]
+```
+`[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety) `
+`[X] Stairs (of respective variety)`
+# Consistency Adjustments
+### Coal
+```
+[A] =S> [X]
+```
+`[A] Log / Hyphae (of variety)`
+`[X] Coal`
+
+_With the interchangeable use of coal and charcoal, this shall be done to facilitate compaction._

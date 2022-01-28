@@ -1,4 +1,11 @@
 # Tiles
+## Layers / Carpets
+```
+[A][A][A] => 9 × [X]
+```
+`[A] Moss Block / Wool (of variety) / Snow Block`
+`[X] Carpet / Layer (of respective variety)`
+## Doors / Trapdoors
 ### Trapdoors
 ```
 [A][A][A]
@@ -6,6 +13,7 @@
 ```
 `[A] Iron Ingot / Planks (of variety)`
 `[X] Trapdoor (of respective variety)`
+## Bars and Panes
 ### Iron Bars
 ```
 [A][A]
@@ -20,22 +28,6 @@
 ```
 `[A] Glass (of variety)`
 `[X] Glass Pane (of respective variety)`
-### Sticks
-```
-[A]
-[A] => 8 × [X]
-```
-`[A] Planks (of variety)`
-`[X] Stick`
-```
-[A]
-[A] => 4 × [X]
-```
-`[A] Bamboo`
-`[X] Stick`
-
-# Blocks
-### Prismarine
 ```
 [A][A]
 [A][A] => 4 × [X]
@@ -85,13 +77,5 @@ _There is no reason for the methodologies of dark prismarine to be different fro
 ```
 `[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety) `
 `[X] Slab (of respective variety)`
-
-_See [Compacting: Compacted Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#compacted-crafting) for additional recipes._
-# Layers / Carpets
-```
-[A][A][A] => 9 × [X]
-```
-`[A] Moss Block / Wool (of variety) / Snow Block`
-`[X] Carpet / Layer (of respective variety)`
 
 _See [Compacting: Compacted Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#compacted-crafting) for additional recipes._

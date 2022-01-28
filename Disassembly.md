@@ -72,15 +72,8 @@ _Seashells, mostly composed of calcium carbonate, shall be a source of the same 
 ```
 `[A] Feather`
 `[X] Bonemeal`
-# Disassembly
-
-### Minecart
-```
-[A] =S> 3 × [X]
-```
-`[A] Minecart`
-`[X] Iron Ingots`
-
+## Metal Melting
+## Heavy Items
 ### Anvil
 ```
 [A] S> 24 × [X]
@@ -97,13 +90,18 @@ _Seashells, mostly composed of calcium carbonate, shall be a source of the same 
 ```
 `[A] Very Damaged Anvil`
 `[X] Iron Ingot`
-### Carpets
+### Cauldron
 ```
-8 × [A] => [X]
+[A] =S> 5 × [X]
 ```
-`[A] Carpet (of variety)`
-`[X] (Material)`
-## Metal Melting
+`[A] Cauldron`
+`[X] Iron Ingot`
+### Minecart
+```
+[A] =S> 3 × [X]
+```
+`[A] Minecart`
+`[X] Iron Ingot`
 ### Armor Pieces
 ```
 [A] =S> 24 × [X]

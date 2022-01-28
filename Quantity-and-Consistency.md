@@ -1,11 +1,46 @@
-
 # Quality of Life
+## Utilities
 ### Leather
 ```
 2 × [A] => [X]
 ```
 `[A] Rabbit Hides`
 `[B] Leather`
+## Trapdoors, Panes and Bars
+### Trapdoors
+```
+[A][A][A]
+[A][A][A] => 4 × [X]
+```
+`[A] Iron Ingot / Planks (of variety)`
+`[X] Trapdoor (of respective variety)`
+### Iron Bars
+```
+[A][A]
+[A][A] => 8 × [X]
+```
+`[A] Iron Ingot`
+`[X] Iron Bars`
+### Glass Panes
+```
+[A][A]
+[A][A] => 8 × [X]
+```
+`[A] Glass (of variety)`
+`[X] Glass Pane (of respective variety)`
+### Sticks
+```
+[A]
+[A] => 8 × [X]
+```
+`[A] Planks (of variety)`
+`[X] Stick`
+```
+[A]
+[A] => 4 × [X]
+```
+`[A] Bamboo`
+`[X] Stick`
 ## Metal Melting
 ### Armor Pieces
 ```
@@ -44,13 +79,6 @@
 ```
 `[A] Iron Shovel / Gold Shovel`
 `[X] Nugget (of respective variety)`
-
-6 Ingots/Planks -> 4 Trapdoors
-4 Iron Ingots -> 12 Iron Bars
-
-2 Planks -> 8 Sticks
-2 Bamboo -> 4 Sticks
-
 # Building Materials
 ## Blocks
 ### Prismarine

@@ -56,6 +56,22 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 `[X] Dropper`
 # Others
 ## Realism
+### Sticks
+```
+[A]
+[A] => 8 × [X]
+```
+`[A] Planks (of variety)`
+`[X] Stick`
+```
+[A]
+[A] => 4 × [X]
+```
+`[A] Bamboo`
+`[X] Stick`
+
+# Blocks
+### Prismarine
 ### Sugar
 ```
 [C] =S> 2 * [Sr]

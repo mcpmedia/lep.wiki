@@ -18,6 +18,7 @@ Metal Tools -> 3 Metal Nugget per Ingot crafted
 ```
 `[A] Prismarine`
 `[X] Prismarine Bricks`
+_There is no reason for the methodologies of prismarine bricks to be different from that of stone bricks._
 ## Stairs / Slabs
 6 Planks -> 8 Stairs
 3 Planks -> 6 Slabs

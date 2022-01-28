@@ -1,4 +1,4 @@
-# Compacting Options
+# Options
 ### Ice
 ```
 [I][I]
@@ -58,11 +58,10 @@ _Wool seem to contain more of and offers a better compacting option for string._
 `[X] Material (of respective variety)`
 ### Carpets / Layers
 ```
-8 × [C] <=> [X]
+8 × [C] => [X]
 ```
 `[C] Carpet / Layer (of variety)`
 `[X] Moss Block / Snow Block / Wool Block (of respective variety)`
-```
 ### Copper
 ```
 [B] => 9 × [C]

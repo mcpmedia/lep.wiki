@@ -1,40 +1,40 @@
 # Compacting Options
 ### Ice
 ```
-[A][A]
-[A][A] <=> [X]
+[I][I]
+[I][I] <=> [P]
 ```
-`[A] Ice`
-`[X] Packed Ice`
+`[I] Ice`
+`[P] Packed Ice`
 ```
-[A][A]
-[A][A] <=> [X]
+[P][P]
+[P][P] <=> [B]
 ```
-`[A] Packed Ice`
-`[X] Blue Ice`
+`[P] Packed Ice`
+`[B] Blue Ice`
 
 _The benefits of upgraded versions do not justify for the materials required, and the compaction options are already sufficient._
 ### Sticks
 ```
-[A]   [A]
-[A][A][A] <=> [X]
-[A]   [A]
+[S]   [S]
+[S][S][S] <=> [L]
+[S]   [S]
 ```
-`[A] Stick`
-`[X] Ladder`
+`[S] Stick`
+`[L] Ladder`
 
 _The scarcity of sticks is addressed by the increased quantity of its production._
 ### String
 ```
-9 × [A] => [X]
+9 × [S] => [W]
 ```
-`[A] String`
-`[X] White Wool`
+`[S] String`
+`[W] White Wool`
 ```
-[A] => 9 × [X]
+[W] => 9 × [S]
 ```
-`[A] Wool (of variety)`
-`[X] String`
+`[W] Wool (of variety)`
+`[S] String`
 
 _Wool seem to contain more of and offers a better compacting option for string._
 # Retrieval Options
@@ -58,21 +58,17 @@ _Wool seem to contain more of and offers a better compacting option for string._
 `[X] Material (of respective variety)`
 ### Carpets / Layers
 ```
-8 × [A] <=> [X]
+8 × [C] <=> [X]
 ```
-`[A] Wool Carpets (of variety)`
-`[X] Wool Block (of respective variety)`
+`[C] Carpet / Layer (of variety)`
+`[X] Moss Block / Snow Block / Wool Block (of respective variety)`
 ```
-8 × [A] <=> [X]
-```
-`[A] Snow Layer`
-`[X] Snow Block`
 ### Copper
 ```
-[A] => 9 × [X]
+[B] => 9 × [C]
 ```
-`[A] Copper Block (of variety)`
-`[X] Copper Ingot`
+`[B] Copper Block (of variety)`
+`[C] Copper Ingot`
 ### Nether Wart
 ```
 [A] => 9 × [X]
@@ -108,19 +104,19 @@ _Wool seem to contain more of and offers a better compacting option for string._
 ```
 [A][A] => 6 × [X]
 ```
-`[A] Moss Block / Wool (of variety) / Snow Block`
+`[A] Moss Block / Snow Block / Wool (of variety)`
 `[X] Carpet / Layer (of respective variety)`
 # Adjustments
 ### Coal
 ```
-[A] =S> [X]
+[L] =S> [C]
 ```
-`[A] Log / Hyphae (of variety)`
-`[X] Coal`
+`[L] Log / Hyphae (of variety)`
+`[C] Coal`
 ```
-[A] <=> [X]
+[H] <=> [C]
 ```
-`[A] Charcoal`
-`[X] Coal`
+`[H] Charcoal`
+`[C] Coal`
 
 _With the interchangeable use of coal and charcoal, this shall be done to facilitate compaction._

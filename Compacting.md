@@ -28,12 +28,14 @@ _The benefits of upgraded versions do not justify for the materials required, an
 `[X] White Wool`
 ### Sticks
 ```
-[A][ ][A]
+[A]   [A]
 [A][A][A] <=> [X]
-[A][ ][A]
+[A]   [A]
 ```
 `[A] Stick`
 `[X] Ladder`
+
+_The scarcity of sticks is addressed by the increased quantity of its production._
 ```
 [A] => 9 × [X]
 ```

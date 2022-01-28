@@ -20,12 +20,6 @@ _The benefits of upgraded versions do not justify for the materials required, an
 ```
 `[A] Nether Wart Block`
 `[X] Nether Wart`
-### String
-```
-9 × [A] => [X]
-```
-`[A] String`
-`[X] White Wool`
 ### Sticks
 ```
 [A]   [A]
@@ -36,12 +30,19 @@ _The benefits of upgraded versions do not justify for the materials required, an
 `[X] Ladder`
 
 _The scarcity of sticks is addressed by the increased quantity of its production._
+### String
+```
+9 × [A] => [X]
+```
+`[A] String`
+`[X] White Wool`
 ```
 [A] => 9 × [X]
 ```
 `[A] Wool (of variety)`
 `[X] String`
 
+_Wool seem to contain more of and offers a better compacting option for string._
 # Retrieval Options
 ### Brick
 ```

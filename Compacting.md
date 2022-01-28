@@ -44,51 +44,35 @@ _The scarcity of sticks is addressed by the increased quantity of its production
 
 _Wool seem to contain more of and offers a better compacting option for string._
 # Retrieval Options
-### Brick
+### Blocks
 ```
 [A] <=> 4 × [X]
 ```
-`[A] Brick Block`
-`[X] Brick`
-### Clay
-```
-[A] <=> 4 × [X]
-```
-`[A] Clay Block`
-`[X] Clay`
-### Quartz
-```
-[A] <=> 4 × [X]
-```
-`[A] Quartz Block / Quartz Pillar / Chiseled Quartz Block / Quartz Brick Block / Smooth Quartz Block`
-`[X] Nether Quartz`
+`[A] Bricks (of variety) / Clay Block / Nether Quartz Block (of variety) / Purpur Block / Prismarine Block (of variety)`
+`[X] Material (of respective variety)`
+### Stairs
 ```
 [A] <=> 3 × [X]
 ```
-`[A] Quartz Stairs`
-`[X] Nether Quartz`
+`[A] Bricks Stairs (of variety) / Nether Quartz Stairs (of variety) / Purpur Stairs / Prismarine Stairs (of variety)`
+`[X] Material (of respective variety)`
+### Slabs
 ```
 [A] <=> 2 × [X]
 ```
-`[A] Quartz Slab`
-`[X] Nether Quartz`
-### Layers / Carpets
-```
-8 × [A] <=> [X]
-```
-`[A] Snow Layer`
-`[X] Snow Block`
+`[A] Bricks Stairs (of variety) / Nether Quartz Stairs (of variety) / Purpur Stairs / Prismarine Stairs (of variety)`
+`[X] Material (of respective variety)`
+### Carpets / Layers
 ```
 8 × [A] <=> [X]
 ```
 `[A] Wool Carpets (of variety)`
 `[X] Wool Block (of respective variety)`
-### Brick
 ```
-[A] => 4 × [X]
+8 × [A] <=> [X]
 ```
-`[A] Brick Block`
-`[X] Brick`
+`[A] Snow Layer`
+`[X] Snow Block`
 ### Copper
 ```
 [A] => 9 × [X]

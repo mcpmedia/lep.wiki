@@ -45,5 +45,11 @@ _There is no reason for the methodologies of dark prismarine to be different fro
 
 _See [Compacting: Compacted Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#compacted-crafting) for additional recipes._
 ## Layers / Carpets
-2 Moss Blocks -> 6 Moss Carpets
-2 Wool -> 6 Carpets
+```
+[A][A][A] => 9 × [X]
+```
+`[A] Moss Block / Wool (of variety) / Snow Block`
+`[X] Carpet / Layer (of respective variety)`
+```
+
+_See [Compacting: Compacted Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#compacted-crafting) for additional recipes._

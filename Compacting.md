@@ -14,12 +14,6 @@
 `[X] Blue Ice`
 
 _The benefits of upgraded versions do not justify for the materials required, and the compaction options are already sufficient._
-### Nether Wart
-```
-[A] => 9 × [X]
-```
-`[A] Nether Wart Block`
-`[X] Nether Wart`
 ### Sticks
 ```
 [A]   [A]
@@ -79,6 +73,12 @@ _Wool seem to contain more of and offers a better compacting option for string._
 ```
 `[A] Copper Block (of variety)`
 `[X] Copper Ingot`
+### Nether Wart
+```
+[A] => 9 × [X]
+```
+`[A] Nether Wart Block`
+`[X] Nether Wart`
 # Compacted Crafting
 ### Stairs
 ```

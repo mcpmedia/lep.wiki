@@ -111,3 +111,31 @@ _Could be deactivated once eyes of ender are no longer needed._
 `[A] String`
 `[B] Leather`
 `[X] Bundle`
+## Armor
+### Chainmail
+```
+[C][C][C]
+[C]   [C] => [H]
+```
+`[C] Chain`
+`[H] Chainmail Helmet`
+```
+[C]   [C]
+[C][C][C] => [P]
+[C][C][C]
+```
+`[C] Chain`
+`[P] Chainmail Chestplate`
+```
+[C][C][C]
+[C]   [C] => [L]
+[C]   [C]
+```
+`[C] Chain`
+`[L] Chainmail Leggings`
+```
+[C]   [C]
+[C]   [C] => [B]
+```
+`[C] Chain`
+`[L] Chainmail Boots`

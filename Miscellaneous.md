@@ -55,7 +55,7 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 `[A] Dispenser`
 `[X] Dropper`
 # Others
-## Realism
+## Materials
 ### Sticks
 ```
 [A]
@@ -77,16 +77,6 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 `[S] Sugar`
 
 _Crushed sugar cane is boiled and crystalized to become cane sugar, this also prevents accidental crafting._
-## Repairing
-### Stripped Log*
-```
-[A] + [B] => [X]
-```
-`[A] Stripped Log / Stripped Hyphae (of variety)`
-`[B] Stick`
-`[X] Log / Hyphae (of respective variety)`
-
-## Materials
 ### Leather
 ```
 2 × [A] => [X]
@@ -148,3 +138,11 @@ _Could be deactivated once eyes of ender are no longer needed._
 ```
 `[C] Chain`
 `[L] Chainmail Boots`
+## Repairing
+### Stripped Log*
+```
+[A] + [B] => [X]
+```
+`[A] Stripped Log / Stripped Hyphae (of variety)`
+`[B] Stick`
+`[X] Log / Hyphae (of respective variety)`

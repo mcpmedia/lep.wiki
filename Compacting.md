@@ -30,9 +30,12 @@ Chiseled/Pillar/Bricks/Quartz Block -> 4 Nether Quartz
 
 2 Material -> Slabs
 3 Material -> Stairs
-
-Ladder -> 7 Sticks
-
+### Brick
+```
+[A] => 4 × [X]
+```
+`[A] Brick Block`
+`[X] Brick`
 
 # Adjustments
 ### Coal
@@ -56,6 +59,14 @@ _With the interchangeable use of coal and charcoal, this shall be done to facili
 ```
 `[A] String`
 `[X] White Wool`
+### Sticks
+```
+[A][ ][A]
+[A][A][A] <=> [X]
+[A][ ][A]
+```
+`[A] Stick`
+`[X] Ladder`
 ```
 [A] => 9 × [X]
 ```

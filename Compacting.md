@@ -109,7 +109,7 @@ _Wool seem to contain more of and offers a better compacting option for string._
 ```
 `[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety) `
 `[X] Stairs (of respective variety)`
-# Consistency Adjustments
+# Adjustments
 ### Coal
 ```
 [A] =S> [X]

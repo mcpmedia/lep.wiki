@@ -1,14 +1,30 @@
-Lossless Compacting
+# Lossless Compacting
+### Ice
+```
+[A][A]
+[A][A] <=> [X]
+```
+`[A] Ice`
+`[X] Packed Ice`
+```
+[A][A]
+[A][A] <=> [X]
+```
+`[A] Packed Ice`
+`[X] Blue Ice`
 
-Lossy Compacting
+# Compacted Crafting
 Snowball
 2 -> Snow Layer
-Snow Layer
-8 -> Snow Block
 Blue Ice <-> 4 Packed Ice <-> 16 Ice
 Compromises
 Log -S> Coal
 Charcoal -> Coal
+
+# Retrieval
+
+Snow Layer
+8 -> Snow Block
 
 Chiseled/Pillar/Bricks/Quartz Block -> 4 Nether Quartz
 
@@ -17,6 +33,31 @@ Chiseled/Pillar/Bricks/Quartz Block -> 4 Nether Quartz
 
 Ladder -> 7 Sticks
 
-Wool <-> 9 String
 
-Copper Block of any Oxidation -> 9 Copper Ingots
+# Adjustments
+### Coal
+
+```
+[A] =S> [X]
+```
+`[A] Log / Hyphae (of variety)`
+`[X] Coal`
+
+_With the interchangeable use of coal and charcoal, this shall be done to facilitate compaction._
+### Copper
+```
+[A] => 9 × [X]
+```
+`[A] Copper Block (of variety)`
+`[X] Copper Ingot`
+### String
+```
+9 × [A] => [X]
+```
+`[A] String`
+`[X] White Wool`
+```
+[A] => 9 × [X]
+```
+`[A] Wool (of variety)`
+`[X] String`

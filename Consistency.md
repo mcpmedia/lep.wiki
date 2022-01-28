@@ -28,6 +28,9 @@
 ```
 `[A] Glass (of variety)`
 `[X] Glass Pane (of respective variety)`
+# Blocks
+## Prismarine Blocks
+### Prismarine Bricks
 ```
 [A][A]
 [A][A] => 4 × [X]

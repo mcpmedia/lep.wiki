@@ -1,4 +1,4 @@
-# Options
+# Scaling
 ### Ice
 ```
 [I][I]
@@ -37,7 +37,7 @@ _The scarcity of sticks is addressed by the increased quantity of its production
 `[S] String`
 
 _Wool seem to contain more of and offers a better compacting option for string._
-# Retrieval Options
+# Retrieval
 ### Blocks
 ```
 [A] <=> 4 × [X]

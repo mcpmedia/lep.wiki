@@ -43,7 +43,7 @@ _There is no reason for the methodologies of dark prismarine to be different fro
 6 Planks -> 8 Stairs
 3 Planks -> 6 Slabs
 
-_See Compacting: Compacted Crafting for additional recipes._
+_See [Compacting: Compacted Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#compacted-crafting) for additional recipes._
 ## Layers / Carpets
 2 Moss Blocks -> 6 Moss Carpets
 2 Wool -> 6 Carpets

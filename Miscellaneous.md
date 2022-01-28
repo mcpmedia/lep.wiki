@@ -34,7 +34,26 @@ _Redstone shall be involved in making signal emitters, and this prevents their a
 
 _A redstone torch shall be involved in the making of a toggleable permanent signal source._
 ## Dispensers
-Dropper to Dispenser 2 Ways
+```
+[A] + [B] => [X]
+```
+`[A] Dropper`
+`[B] Bow`
+`[X] Dispenser`
+```
+   [B][C]   [C][B]
+[B][A][C] / [C][A][B] => [X]
+   [B][C]   [C][B]
+```
+`[A] Dropper`
+`[B] Stick`
+`[C] String`
+`[X] Dispenser`
+```
+[A] =S> [X]
+```
+`[A] Dispenser`
+`[X] Dropper`
 # Convenience
 ## Consistency
 Leather for Bundles

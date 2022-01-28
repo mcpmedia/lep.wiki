@@ -37,8 +37,28 @@ _Could be deactivated once eyes of ender are no longer needed._
 ```
 `[A] Feather`
 `[X] Bonemeal`
+### Cobweb
+```
+[A] => 3 × [X]
+```
+`[A] Cobweb`
+`[X] String`
+### Dead Bush
+```
+[A] => 4 × [X]
+```
+`[A] Dead Bush`
+`[X] Sticks`
+### Vines
+```
+[A] => 3 × [X]
+```
+`[A] Cobweb`
+`[X] String`
+Dead Bush -> 4 Sticks
+Vine -> 2 Sticks
 # Disassembly
-### Enchanted Book 
+### Boats
 ```
 [A] => 4 × [X]
 ```
@@ -52,7 +72,7 @@ _Could be deactivated once eyes of ender are no longer needed._
 `[X] Stick`
 ### Minecart
 ```
-[A] => 3 × [X]
+[A] =S> 3 × [X]
 ```
 `[A] Minecart`
 `[X] Iron Ingots`
@@ -62,13 +82,6 @@ _Could be deactivated once eyes of ender are no longer needed._
 ```
 `[A] Horse Armor (of variety)`
 `[X] (Material of respective variety)`
-### Stripped Log*
-```
-[A] + [B] => [X]
-```
-`[A] Stripped Log (of variety)`
-`[B] Stick`
-`[X] Log (of respective variety)`
 ### Fences
 ```
 [A] => 2 × [X]

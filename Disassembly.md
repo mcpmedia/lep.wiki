@@ -1,4 +1,4 @@
-# Dead-End Items
+# Dismantling
 ### Saddle
 ```
 [A] => 3 × [X]
@@ -7,6 +7,15 @@
 `[X] Leather`
 
 _Assumed to be made out of leather, can be torn apart for retrieval._
+### Books
+```
+[A] => 3 × [X]
+```
+`[A] Enchanted Book / Book`
+`[X] Paper`
+
+_Can be ripped apart to remove enchantments, losing leather in the process, especially useful for those with curses._
+# Breaking Down
 ### Nautilus Shell
 ```
 [A] => 3 × [X]
@@ -15,22 +24,6 @@ _Assumed to be made out of leather, can be torn apart for retrieval._
 `[X] Bonemeal`
 
 _Seashells, mostly composed of calcium carbonate, shall be a source of the same fertilizer derived from bones._
-### Enchanted Book 
-```
-[A] => 3 × [X]
-```
-`[A] Enchanted Book`
-`[X] Paper`
-
-_Can be ripped apart to remove its enchantment, losing leather in the process, especially useful for those with curses._
-### Eye of Ender
-```
-[A] => [X]
-```
-`[A] Eye of Ender`
-`[X] Ender Pearl`
-
-_Could be deactivated once eyes of ender are no longer needed._
 ### Feather
 ```
 [A] => [X]

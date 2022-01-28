@@ -1,5 +1,5 @@
 # Redstone
-## Redstone Components
+## Signal Emitters
 ### Buttons
 ```
 [A] = [B] => 4 * [X]
@@ -7,7 +7,7 @@
 `[A] Planks (of variety) / Stone`
 `[X] Button (of respective variety)`
 
-_Redstone shall be involved in making signal emitters, and this prevents their accidental crafting._
+_Redstone shall be involved, and this prevents accidental crafting._
 ### Pressure Plates
 ```
 [A][B][A] => 2 * [X]
@@ -69,9 +69,6 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 ```
 `[A] Bamboo`
 `[X] Stick`
-
-# Blocks
-### Prismarine
 ### Sugar
 ```
 [C] =S> 2 * [Sr]

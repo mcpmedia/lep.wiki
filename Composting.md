@@ -1,41 +1,30 @@
-# Pre-Compost Work
+# Compost Preprocessing
 _Converts theoretically compostable items into moss for composting._
 
-Desirable Food Stuffs
-Steak
-Baked Potato
-Cake
--> 10 Moss Carpet
+## Selective Foods
+### Cooked Meats
+```
+[A] => 4 * [X]
+```
+`[A] Steak / Cooked Porkchop`
+`[X] Moss Carpet`
+### Other Cooked Meats
+```
+[A] => 3 * [X]
+```
+`[A] Cooked Cod / Cooked Salmon / Cooked Mutton / Cooked Chicken / Cooked Rabbit`
+`[X] Moss Carpet`
+### Other Foods
+```
+[A] => 2 * [X]
+```
+`[A] Chorus Fruit / Poisonous Potato / Raw Beef / Raw Porkchop / Raw Cod / Raw Salmon / Raw Rabbit / Raw Mutton`
+`[X] Moss Carpet`
 
-3 Hunger-Cooked Meat
--> 8 Moss Carpet
-
-Carrot
-Raw Meat
-Inedible Fish
--> 6 Moss Carpet
-
-Potato
-Poisonous Potato
--> 4 Moss Carpet
-
-Melon Slice
-Cookie
-Dried Kelp
--> 2 Moss Carpet
-
-Undesirable Food Stuffs
-Rotten Flesh
-Spider Eye
-Egg
-Fermented Spider Eye
-Rabbit's Foot
--> 2 Moss Carpet
-
-*Golden Food Stuffs and Stews are not compostable
-
-Vegetations
-Kelp
-Kelp Block
--> 3 Moss Carpet
-*It shall be intentional that Moss Blocks are comparatively inefficient in composting due to lack of spacing.
+_Golden items and liquids are not compostable_
+## Other Organics
+```
+[A] => 2 * [X]
+```
+`[A] Rotten Flesh / Spider Eye / Egg / Fermented Spider Eye / Rabbit's Foot`
+`[X] Moss Carpet`

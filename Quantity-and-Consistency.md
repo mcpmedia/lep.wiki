@@ -1,7 +1,49 @@
-2 Rabbit Hides -> Leather
 
-
-Metal Tools -> 3 Metal Nugget per Ingot crafted
+# Quality of Life
+### Leather
+```
+2 × [A] => [X]
+```
+`[A] Rabbit Hides`
+`[B] Leather`
+## Metal Melting
+### Armor Pieces
+```
+[A] =S> 24 × [X]
+```
+`[A] Iron Chestplate / Golden Chestplate`
+`[X] Nugget (of respective variety)`
+```
+[A] =S> 21 × [X]
+```
+`[A] Iron Pants / Golden Pants`
+`[X] Nugget (of respective variety)`
+```
+[A] =S> 15 × [X]
+```
+`[A] Iron Helmet / Golden Helmet`
+`[X] Nugget (of respective variety)`
+```
+[A] =S> 16 × [X]
+```
+`[A] Iron Boots / Golden Boots `
+`[X] Nugget (of respective variety)`
+### Tools
+```
+[A] =S> 9 × [X]
+```
+`[A] Iron Pickaxe / Iron Axe / Gold Pickaxe / Gold Axe`
+`[X] Nugget (of respective variety)`
+```
+[A] =S> 6 × [X]
+```
+`[A] Iron Hoe / Iron Sword / Gold Hoe / Gold Sword`
+`[X] Nugget (of respective variety)`
+```
+[A] =S> 3 × [X]
+```
+`[A] Iron Shovel / Gold Shovel`
+`[X] Nugget (of respective variety)`
 
 6 Ingots/Planks -> 4 Trapdoors
 4 Iron Ingots -> 12 Iron Bars

@@ -1,13 +1,12 @@
-Leather for Bundles
-
+# Redstone
+## 
 Plank + Redstone -> 4 Wooden Button
 Stone + Redstone -> 4 Button
 2 Material + Redstone -> 2 Pressure Plates
+_Redstone should be a component of a signal emitter, and this prevents their accidental crafting._
 
-Dead Bush -> 4 Sticks
-Vine -> 2 Sticks
+Leather for Bundles
 
-3 Material -> 4/1 Stairs
-2 Material -> 4/1 Slab
+
 
 Dropper to Dispenser 2 Ways

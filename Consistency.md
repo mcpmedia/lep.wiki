@@ -81,4 +81,4 @@ _There is no reason for the methodologies of dark prismarine to be different fro
 `[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety) `
 `[X] Slab (of respective variety)`
 
-_See [Compacting: Compacted Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#compacted-crafting) for additional recipes._
+_See [Compacting: Mini Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#mini-crafting) for additional recipes._

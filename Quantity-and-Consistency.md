@@ -39,9 +39,14 @@ _There is no reason for the methodologies of prismarine bricks to be different f
 `[X] Prismarine`
 
 _There is no reason for the methodologies of dark prismarine to be different from that of dyeing._
-## Stairs / Slabs
-6 Planks -> 8 Stairs
-3 Planks -> 6 Slabs
+## Stairs
+```
+[A]               [A]
+[A][A]    /    [A][A] => 8 × [X]
+[A][A][A]   [A][A][A]
+```
+`[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety) `
+`[X] Stairs (of respective variety)`
 
 _See [Compacting: Compacted Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#compacted-crafting) for additional recipes._
 ## Layers / Carpets

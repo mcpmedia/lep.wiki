@@ -13,18 +13,20 @@
 `[A] Packed Ice`
 `[X] Blue Ice`
 
+Blue Ice <-> 4 Packed Ice <-> 16 Ice
+
 # Compacted Crafting
 Snowball
 2 -> Snow Layer
-Blue Ice <-> 4 Packed Ice <-> 16 Ice
+
 Compromises
 Log -S> Coal
 Charcoal -> Coal
 
 # Retrieval
 
-Snow Layer
-8 -> Snow Block
+Snow Layer / Moss Carpet / Wool Carpet
+8 -> Material
 
 Chiseled/Pillar/Bricks/Quartz Block -> 4 Nether Quartz
 

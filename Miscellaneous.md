@@ -1,0 +1,49 @@
+# Redstone
+## Redstone Components
+### Buttons
+```
+[A] = [B] => 4 * [X]
+```
+`[A] Planks (of variety) / Stone`
+`[X] Button (of respective variety)`
+
+_Redstone shall be involved in making signal emitters, and this prevents their accidental crafting._
+### Pressure Plates
+```
+[A][B][A] => 2 * [X]
+```
+`[A] Planks (of variety) / Stone / Iron Ingot / Gold Ingot`
+`[X] Pressure Plate (of respective variety)`
+### Lever
+```
+[A]
+[B] => [X]
+```
+`[A] Redstone Torch`
+`[B] Cobblestone (of variety)`
+`[X] Lever`
+```
+[A]
+[B] => [X]
+[C]
+```
+`[A] Redstone`
+`[B] Stick`
+`[C] Cobblestone (of variety)`
+`[X] Lever`
+
+_A redstone torch shall be involved in the making of a toggleable permanent signal source._
+## Dispensers
+Dropper to Dispenser 2 Ways
+# Convenience
+## Consistency
+Leather for Bundles
+## Repairing
+### Stripped Log*
+```
+[A] + [B] => [X]
+```
+`[A] Stripped Log / Stripped Hyphae (of variety)`
+`[B] Stick`
+`[X] Log / Hyphae (of respective variety)`
+

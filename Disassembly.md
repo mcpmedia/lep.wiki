@@ -17,13 +17,13 @@ _Assumed to be made out of leather, can be torn apart for retrieval._
 `[X] Paper`
 
 _Can be ripped apart to remove enchantments, losing leather in the process, especially useful for those with curses._
+## Entities
 ### Boats
 ```
 [A] => 4 × [X]
 ```
 `[A] Boat (of variety)`
 `[X] Stick`
-## Entities
 ### Armor Stand
 ```
 [A] => 2 × [X]

@@ -117,5 +117,10 @@ _Wool seem to contain more of and offers a better compacting option for string._
 ```
 `[A] Log / Hyphae (of variety)`
 `[X] Coal`
+```
+[A] <=> [X]
+```
+`[A] Charcoal`
+`[X] Coal`
 
 _With the interchangeable use of coal and charcoal, this shall be done to facilitate compaction._

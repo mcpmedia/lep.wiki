@@ -50,6 +50,5 @@ _See [Compacting: Compacted Crafting](https://github.com/mcpmedia/lep/wiki/Compa
 ```
 `[A] Moss Block / Wool (of variety) / Snow Block`
 `[X] Carpet / Layer (of respective variety)`
-```
 
 _See [Compacting: Compacted Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#compacted-crafting) for additional recipes._

@@ -73,3 +73,28 @@ _Crushed sugar cane is boiled and crystalized to become cane sugar, this also pr
 `[B] Stick`
 `[X] Log / Hyphae (of respective variety)`
 
+## Materials
+### Leather
+```
+2 × [A] => [X]
+```
+`[A] Rabbit Hides`
+`[X] Leather`
+### Eye of Ender
+```
+[A] => [X]
+```
+`[A] Eye of Ender`
+`[X] Ender Pearl`
+
+_Could be deactivated once eyes of ender are no longer needed._
+## Tools
+### Bundle
+```
+[A][B][A]
+[B]   [B] => [X]
+[B][B][B]
+```
+`[A] String`
+`[B] Leather`
+`[X] Bundle`

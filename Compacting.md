@@ -74,7 +74,7 @@ _Wool seem to contain more of and offers a better compacting option for string._
 ```
 `[A] Nether Wart Block`
 `[X] Nether Wart`
-# Compacted Crafting
+# Mini Crafting
 ### Stairs
 ```
 [A]         [A]

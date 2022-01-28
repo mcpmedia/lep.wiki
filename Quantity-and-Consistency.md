@@ -5,7 +5,16 @@
 2 × [A] => [X]
 ```
 `[A] Rabbit Hides`
+`[X] Leather`
+### Bundle
+```
+[A][B][A]
+[B]   [B] => [X]
+[B][B][B]
+```
+`[A] String`
 `[B] Leather`
+`[X] Bundle`
 ## Trapdoors, Panes and Bars
 ### Trapdoors
 ```

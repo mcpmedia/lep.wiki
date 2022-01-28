@@ -18,6 +18,8 @@ Metal Tools -> 3 Metal Nugget per Ingot crafted
 ```
 `[A] Prismarine`
 `[X] Prismarine Bricks`
+
+_There is no reason for the methodologies of prismarine bricks to be different from that of stone bricks._
 ### Dark Prismarine
 ```
 [A][A][A]
@@ -36,7 +38,7 @@ Metal Tools -> 3 Metal Nugget per Ingot crafted
 `[B] White Dye`
 `[X] Prismarine`
 
-_There is no reason for the methodologies of prismarine bricks to be different from that of stone bricks._
+_There is no reason for the methodologies of dark prismarine to be different from that of dyeing._
 ## Stairs / Slabs
 6 Planks -> 8 Stairs
 3 Planks -> 6 Slabs

@@ -1,4 +1,5 @@
 # Dismantling
+## Tools
 ### Saddle
 ```
 [A] => 3 × [X]
@@ -7,6 +8,7 @@
 `[X] Leather`
 
 _Assumed to be made out of leather, can be torn apart for retrieval._
+## Materials
 ### Books
 ```
 [A] => 3 × [X]
@@ -15,21 +17,20 @@ _Assumed to be made out of leather, can be torn apart for retrieval._
 `[X] Paper`
 
 _Can be ripped apart to remove enchantments, losing leather in the process, especially useful for those with curses._
-# Breaking Down
-### Nautilus Shell
+### Boats
 ```
-[A] => 3 × [X]
+[A] => 4 × [X]
 ```
-`[A] Nautilus Shell`
-`[X] Bonemeal`
-
-_Seashells, mostly composed of calcium carbonate, shall be a source of the same fertilizer derived from bones._
-### Feather
+`[A] Boat (of variety)`
+`[X] Stick`
+## Entities
+### Armor Stand
 ```
-[A] => [X]
+[A] => 2 × [X]
 ```
-`[A] Feather`
-`[X] Bonemeal`
+`[A] Armor Stand`
+`[X] Stick`
+## Organics
 ### Cobweb
 ```
 [A] => 3 × [X]
@@ -46,47 +47,40 @@ _Seashells, mostly composed of calcium carbonate, shall be a source of the same 
 ```
 [A] => 3 × [X]
 ```
-`[A] Cobweb`
+`[A] Vines`
 `[X] String`
-Dead Bush -> 4 Sticks
-Vine -> 2 Sticks
-# Disassembly
-### Boats
-```
-[A] => 4 × [X]
-```
-`[A] Boat (of variety)`
-`[X] Stick`
-### Armor Stand
-```
-[A] => 2 × [X]
-```
-`[A] Armor Stand`
-`[X] Stick`
-### Minecart
-```
-[A] =S> 3 × [X]
-```
-`[A] Minecart`
-`[X] Iron Ingots`
+## Salvaging
 ### Horse Armor
 ```
 [A] => 3 × [X]
 ```
 `[A] Horse Armor (of variety)`
 `[X] (Material of respective variety)`
-### Fences
-```
-[A] => 2 × [X]
-```
-`[A] Fence / Fence Gate (of variety)`
-`[X] Stick`
-### TNT
+# Breaking Down
+## Calcium-Based
+### Nautilus Shell
 ```
 [A] => 3 × [X]
 ```
-`[A] TNT`
-`[X] Gunpowder`
+`[A] Nautilus Shell`
+`[X] Bonemeal`
+
+_Seashells, mostly composed of calcium carbonate, shall be a source of the same fertilizer derived from bones._
+### Feather
+```
+[A] => [X]
+```
+`[A] Feather`
+`[X] Bonemeal`
+# Disassembly
+
+### Minecart
+```
+[A] =S> 3 × [X]
+```
+`[A] Minecart`
+`[X] Iron Ingots`
+
 ### Anvil
 ```
 [A] S> 24 × [X]
@@ -109,3 +103,41 @@ Vine -> 2 Sticks
 ```
 `[A] Carpet (of variety)`
 `[X] (Material)`
+## Metal Melting
+### Armor Pieces
+```
+[A] =S> 24 × [X]
+```
+`[A] Iron Chestplate / Golden Chestplate`
+`[X] Nugget (of respective variety)`
+```
+[A] =S> 21 × [X]
+```
+`[A] Iron Pants / Golden Pants`
+`[X] Nugget (of respective variety)`
+```
+[A] =S> 15 × [X]
+```
+`[A] Iron Helmet / Golden Helmet`
+`[X] Nugget (of respective variety)`
+```
+[A] =S> 16 × [X]
+```
+`[A] Iron Boots / Golden Boots `
+`[X] Nugget (of respective variety)`
+### Tools
+```
+[A] =S> 9 × [X]
+```
+`[A] Iron Pickaxe / Iron Axe / Gold Pickaxe / Gold Axe`
+`[X] Nugget (of respective variety)`
+```
+[A] =S> 6 × [X]
+```
+`[A] Iron Hoe / Iron Sword / Gold Hoe / Gold Sword`
+`[X] Nugget (of respective variety)`
+```
+[A] =S> 3 × [X]
+```
+`[A] Iron Shovel / Gold Shovel`
+`[X] Nugget (of respective variety)`

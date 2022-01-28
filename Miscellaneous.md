@@ -55,8 +55,6 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 `[A] Dispenser`
 `[X] Dropper`
 # Convenience
-## Consistency
-Leather for Bundles
 ## Repairing
 ### Stripped Log*
 ```

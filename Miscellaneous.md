@@ -93,6 +93,15 @@ _Crushed sugar cane is boiled and crystalized to become cane sugar, this also pr
 ```
 `[A] Rabbit Hides`
 `[X] Leather`
+### Chain
+```
+[N]
+[I] => 2 × [C]
+[N]
+```
+`[N] Iron Nugget`
+`[I] Iron Ingot`
+`[C] Chain`
 ### Eye of Ender
 ```
 [A] => [X]

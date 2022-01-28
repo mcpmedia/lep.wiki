@@ -7,21 +7,43 @@
 `[A] Moss Block / Snow Block / Wool (of variety)`
 `[X] Carpet / Layer (of respective variety)`
 ## Doors / Trapdoors
+### Doors
+```
+[A][A]
+[A][A] => 4 × [X]
+[A][A]
+```
+`[A] Planks (of variety)`
+`[X] Wooden Door (of respective variety)`
+```
+[A][A]
+[A][A] => 2 × [X]
+[A][A]
+```
+`[A] Iron Ingot`
+`[X] Iron Door`
 ### Trapdoors
+```
+[A][A][A]
+[A][A][A] => 8 × [X]
+```
+`[A] Planks (of variety)`
+`[X] Wooden Trapdoor (of respective variety)`
 ```
 [A][A][A]
 [A][A][A] => 4 × [X]
 ```
-`[A] Iron Ingot / Planks (of variety)`
-`[X] Trapdoor (of respective variety)`
+`[A] Iron Ingot`
+`[X] Iron Trapdoor`
 ## Bars and Panes
 ### Iron Bars
 ```
-[A][A]
-[A][A] => 8 × [X]
+[I]   [I]
+[I]   [I] => 12 × [B]
+[I]   [I]
 ```
-`[A] Iron Ingot`
-`[X] Iron Bars`
+`[I] Iron Ingot`
+`[B] Iron Bars`
 ### Glass Panes
 ```
 [A][A]

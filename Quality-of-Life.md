@@ -59,44 +59,7 @@ _Could be deactivated once eyes of ender are no longer needed._
 ```
 `[A] Bamboo`
 `[X] Stick`
-## Metal Melting
-### Armor Pieces
-```
-[A] =S> 24 × [X]
-```
-`[A] Iron Chestplate / Golden Chestplate`
-`[X] Nugget (of respective variety)`
-```
-[A] =S> 21 × [X]
-```
-`[A] Iron Pants / Golden Pants`
-`[X] Nugget (of respective variety)`
-```
-[A] =S> 15 × [X]
-```
-`[A] Iron Helmet / Golden Helmet`
-`[X] Nugget (of respective variety)`
-```
-[A] =S> 16 × [X]
-```
-`[A] Iron Boots / Golden Boots `
-`[X] Nugget (of respective variety)`
-### Tools
-```
-[A] =S> 9 × [X]
-```
-`[A] Iron Pickaxe / Iron Axe / Gold Pickaxe / Gold Axe`
-`[X] Nugget (of respective variety)`
-```
-[A] =S> 6 × [X]
-```
-`[A] Iron Hoe / Iron Sword / Gold Hoe / Gold Sword`
-`[X] Nugget (of respective variety)`
-```
-[A] =S> 3 × [X]
-```
-`[A] Iron Shovel / Gold Shovel`
-`[X] Nugget (of respective variety)`
+
 # Building Materials
 ## Blocks
 ### Prismarine

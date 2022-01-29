@@ -13,7 +13,7 @@ _Assumed to be made out of leather, can be torn apart for retrieval._
 ```
 [A] => 3 × [X]
 ```
-`[A] Enchanted Book / Book`
+`[A] Enchanted Book / Book / Book and Quill / Written Book`
 `[X] Paper`
 
 _Can be ripped apart to remove enchantments, losing leather in the process, especially useful for those with curses._

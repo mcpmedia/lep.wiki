@@ -144,7 +144,7 @@ _Could be deactivated once eyes of ender are no longer needed._
 `[C] Chain`
 `[L] Chainmail Boots`
 ## Repairing
-### Stripped Log*
+### Stripped Log* (TBI)
 ```
 [A] + [B] => [X]
 ```

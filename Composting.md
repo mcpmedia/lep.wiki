@@ -18,7 +18,7 @@ _Converts theoretically compostable items into moss for composting._
 ```
 [A] => 2 * [M]
 ```
-`[A] Chorus Fruit / Poisonous Potato / Raw Beef / Raw Porkchop / Raw Cod / Raw Salmon / Raw Rabbit / Raw Mutton`
+`[A] Chorus Fruit / Poisonous Potato / Raw Beef / Raw Porkchop / Raw Cod / Raw Salmon / Raw Rabbit / Raw Mutton / Pufferfish / Tropical Fish`
 `[M] Moss Carpet`
 
 _Golden items and liquids are not compostable_

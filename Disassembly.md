@@ -74,68 +74,23 @@ _Seashells, mostly composed of calcium carbonate, shall be a source of the same 
 `[X] Bonemeal`
 ## Metal Melting
 ## Heavy Items
-### Anvil
+### Anvils
 ```
 [A] S> 24 × [X]
 ```
-`[A] Anvil`
+`[A] Anvil / Damaged Anvil / Very Damaged Anvil`
 `[X] Iron Ingot`
+## Light Items
+### Cauldrons / Minecarts
 ```
-[A] S> 16 × [X]
+[A] =S> [X]
 ```
-`[A] Damaged Anvil`
+`[A] Cauldron / Minecart`
 `[X] Iron Ingot`
-```
-[A] S> 8 × [X]
-```
-`[A] Very Damaged Anvil`
-`[X] Iron Ingot`
-### Cauldron
-```
-[A] =S> 5 × [X]
-```
-`[A] Cauldron`
-`[X] Iron Ingot`
-### Minecart
-```
-[A] =S> 3 × [X]
-```
-`[A] Minecart`
-`[X] Iron Ingot`
+## Light Items
 ### Armor Pieces
 ```
-[A] =S> 24 × [X]
+[A] =S> [X]
 ```
-`[A] Iron Chestplate / Golden Chestplate`
-`[X] Nugget (of respective variety)`
-```
-[A] =S> 21 × [X]
-```
-`[A] Iron Pants / Golden Pants`
-`[X] Nugget (of respective variety)`
-```
-[A] =S> 15 × [X]
-```
-`[A] Iron Helmet / Golden Helmet`
-`[X] Nugget (of respective variety)`
-```
-[A] =S> 16 × [X]
-```
-`[A] Iron Boots / Golden Boots `
-`[X] Nugget (of respective variety)`
-### Tools
-```
-[A] =S> 9 × [X]
-```
-`[A] Iron Pickaxe / Iron Axe / Gold Pickaxe / Gold Axe`
-`[X] Nugget (of respective variety)`
-```
-[A] =S> 6 × [X]
-```
-`[A] Iron Hoe / Iron Sword / Gold Hoe / Gold Sword`
-`[X] Nugget (of respective variety)`
-```
-[A] =S> 3 × [X]
-```
-`[A] Iron Shovel / Gold Shovel`
-`[X] Nugget (of respective variety)`
+`[A] Metal Armor (of variety)`
+`[X] Ingot (of respective variety)`

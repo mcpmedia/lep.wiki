@@ -76,10 +76,10 @@ _Seashells, mostly composed of calcium carbonate, shall be a source of the same 
 ## Heavy Items
 ### Anvils
 ```
-[A] S> 24 × [X]
+[A] S> [X]
 ```
 `[A] Anvil / Damaged Anvil / Very Damaged Anvil`
-`[X] Iron Ingot`
+`[X] Iron Block`
 ## Light Items
 ### Cauldrons / Minecarts
 ```

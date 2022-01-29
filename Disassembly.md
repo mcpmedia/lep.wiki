@@ -52,7 +52,7 @@ _Can be ripped apart to remove enchantments, losing leather in the process, espe
 ## Salvaging
 ### Horse Armor
 ```
-[A] => 3 × [X]
+[A] => [X]
 ```
 `[A] Horse Armor (of variety)`
 `[X] (Material of respective variety)`

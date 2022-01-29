@@ -12,7 +12,12 @@ _Redstone shall be involved, and this prevents accidental crafting._
 ```
 [A][B][A] => 2 * [X]
 ```
-`[A] Planks (of variety) / Stone / Iron Ingot / Gold Ingot`
+`[A] Planks / Stone (of variety)`
+`[X] Pressure Plate (of respective variety)`
+```
+[A][B][A] => [X]
+```
+`[A] Iron Ingot / Gold Ingot`
 `[X] Pressure Plate (of respective variety)`
 ### Lever
 ```

@@ -77,7 +77,7 @@ _There shall be a way to compactly store nether wart, while harvesting from the 
 ```
 `[B] Copper Block (of variety)`
 `[C] Copper Ingot`
-# Mini Crafting
+# Mini Crafting (TBI)
 ### Stairs
 ```
 [A]         [A]

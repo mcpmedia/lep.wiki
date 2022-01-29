@@ -2,7 +2,7 @@
 ## Signal Emitters
 ### Buttons
 ```
-[A] = [B] => 4 * [X]
+[A] + [B] => 4 * [X]
 ```
 `[A] Planks (of variety) / Stone`
 `[X] Button (of respective variety)`

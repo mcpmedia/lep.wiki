@@ -4,7 +4,7 @@
 ```
 [A] + [B] => 4 * [X]
 ```
-`[A] Planks (of variety) / Stone`
+`[A] Planks / Stone (of variety)`
 `[X] Button (of respective variety)`
 
 _Redstone shall be involved, and this prevents accidental crafting._

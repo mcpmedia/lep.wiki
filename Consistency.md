@@ -81,7 +81,7 @@ _There is no reason for the methodologies of prismarine bricks to be different f
 `[X] Prismarine`
 
 _There is no reason for the methodologies of dark prismarine to be different from that of dyeing._
-## Stairs / Slabs
+## Stairs / Slabs (TBI)
 ### Stairs
 ```
 [A]               [A]

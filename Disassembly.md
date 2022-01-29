@@ -87,7 +87,6 @@ _Seashells, mostly composed of calcium carbonate, shall be a source of the same 
 ```
 `[A] Cauldron / Minecart`
 `[X] Iron Ingot`
-## Light Items
 ### Armor Pieces
 ```
 [A] =S> [X]

@@ -45,7 +45,7 @@ _Wool seem to contain more of and offers a better compacting option for string._
 `[B] Nether Wart Block`
 `[W] Nether Wart`
 
-_There shall be a way to compactly store nether wart, while harvesting from the nether shall not be overtuned.
+_There shall be a way to compactly store nether wart, while harvesting from the nether shall not be overtuned._
 # Retrieval
 ### Blocks
 ```

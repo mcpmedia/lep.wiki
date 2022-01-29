@@ -76,7 +76,7 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 `[X] Stick`
 ### Sugar
 ```
-[C] =S> 2 * [Sr]
+[C] =S> 2 * [S]
 ```
 `[C] Sugar Cane`
 `[S] Sugar`

@@ -76,7 +76,7 @@ _Seashells, mostly composed of calcium carbonate, shall be a source of the same 
 ## Heavy Items
 ### Anvils
 ```
-[A] S> [X]
+[A] =S> [X]
 ```
 `[A] Anvil / Damaged Anvil / Very Damaged Anvil`
 `[X] Iron Block`
@@ -91,5 +91,10 @@ _Seashells, mostly composed of calcium carbonate, shall be a source of the same 
 ```
 [A] =S> [X]
 ```
-`[A] Metal Armor (of variety)`
+`[A] Iron / Golden Armor (of variety)`
 `[X] Ingot (of respective variety)`
+```
+[A] =S> [X]
+```
+`[A] Chainmail Armor (of variety)`
+`[X] Iron Nugget`

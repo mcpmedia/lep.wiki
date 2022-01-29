@@ -37,6 +37,15 @@ _The scarcity of sticks is addressed by the increased quantity of its production
 `[S] String`
 
 _Wool seem to contain more of and offers a better compacting option for string._
+### Nether Wart
+```
+[B][B]
+[B][B] <=> [W]
+```
+`[B] Nether Wart Block`
+`[W] Nether Wart`
+
+_There shall be a way to compactly store nether wart, while harvesting from the nether shall not be overtuned.
 # Retrieval
 ### Blocks
 ```
@@ -68,12 +77,6 @@ _Wool seem to contain more of and offers a better compacting option for string._
 ```
 `[B] Copper Block (of variety)`
 `[C] Copper Ingot`
-### Nether Wart
-```
-[A] => 9 × [X]
-```
-`[A] Nether Wart Block`
-`[X] Nether Wart`
 # Mini Crafting
 ### Stairs
 ```

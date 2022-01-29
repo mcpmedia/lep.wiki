@@ -29,8 +29,15 @@ _Converts theoretically compostable items into moss for composting._
 
 _Golden items and liquids are not compostable_
 ## Other Organics
+### Large
+```
+[A] => 2 * [M]
+```
+`[A] Rotten Flesh`
+`[M] Moss Carpet`
+### Small
 ```
 [A] => [M]
 ```
-`[A] Rotten Flesh / Spider Eye / Egg / Fermented Spider Eye / Rabbit's Foot`
+`[A] Spider Eye / Egg / Fermented Spider Eye / Rabbit's Foot`
 `[M] Moss Carpet`

@@ -45,9 +45,9 @@ _Can be ripped apart to remove enchantments, losing leather in the process, espe
 `[X] Sticks`
 ### Vines
 ```
-[A] => 3 × [X]
+[A] => 2 × [X]
 ```
-`[A] Vines`
+`[A] Vines / Glow Lichen / Glow Berries`
 `[X] String`
 ## Salvaging
 ### Horse Armor

@@ -55,7 +55,31 @@ _Can be ripped apart to remove enchantments, losing leather in the process, espe
 [A] => [X]
 ```
 `[A] Horse Armor (of variety)`
-`[X] (Material of respective variety)`
+`[X] Material (of respective variety)`
+### Diamond / Leather Helmet
+```
+[A] => 3 × [X]
+```
+`[A] Diamond / Leather Helmet`
+`[X] Material (of respective variety)`
+### Diamond / Leather Chestplate
+```
+[A] => 6 × [X]
+```
+`[A] Diamond / Leather Chestplate`
+`[X] Material (of respective variety)`
+### Diamond / Leather Leggings
+```
+[A] => 5 × [X]
+```
+`[A] Diamond / Leather Leggings`
+`[X] Material (of respective variety)`
+### Diamond / Leather Boots
+```
+[A] => 2 × [X]
+```
+`[A] Diamond / Leather Boots`
+`[X] Material (of respective variety)`
 # Breaking Down
 ## Calcium-Based
 ### Nautilus Shell

@@ -9,7 +9,7 @@
 
 _By the assumed size of coal (charcoal), it shall be made more accessible._
 ```
-[H] <=> [C]
+[H] => [C]
 ```
 `[H] Charcoal`
 `[C] Coal`

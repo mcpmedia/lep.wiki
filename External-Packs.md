@@ -1,5 +1,7 @@
 # Recommended for Single Player
 ## VanillaTweaks
+### Armor Statues
+### Durability Ping
 ### Fast Leaf Decay
 ### More Mob Heads
 ### Silence Mobs

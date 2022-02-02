@@ -2,7 +2,7 @@
 ## Convenience
 ### Compacting for Better Storage and Mobility
 ## Logical Improvements
-### Making Numerical Sense
+### Proportionating
 Carpets
 ### Consistency
 Iron Trapdoors and Wooden Trapdoors
@@ -11,7 +11,7 @@ Iron Trapdoors and Wooden Trapdoors
 ### Better Composting
 ## Not Intended to Make the Game Easier
 ### No Reverse Crafting
-Despite the need for convenience, there shall not be an option to reverse craft everything, at least not without a penalty. 
+Despite the notion of convenience, there shall not be options to reverse craft everything, at least not without a penalty. 
 # Compromises
 ### Enabled/Disabled Items
 Charcoal / Bundle

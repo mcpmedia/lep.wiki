@@ -24,3 +24,5 @@ _Prevents AFK players from allowing endermen to take away blocks in loaded chunk
 ## Custom
 ### Rain Oxidation
 _Allows copper to oxidize 4-6 times faster when it is raining._
+### Not Too Expensive
+_Caps anvil repair costs at 33 levels to allow stacking enchantments, etc._

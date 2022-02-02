@@ -102,17 +102,3 @@ _There shall be a way to compactly store nether wart, while harvesting from the 
 ```
 `[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety)`
 `[X] Slab (of respective variety)`
-# Adjustments
-### Coal
-```
-[L] =S> [C]
-```
-`[L] Log / Hyphae (of variety)`
-`[C] Coal`
-```
-[H] <=> [C]
-```
-`[H] Charcoal`
-`[C] Coal`
-
-_With the interchangeable use of coal and charcoal, this shall be done to facilitate compaction._

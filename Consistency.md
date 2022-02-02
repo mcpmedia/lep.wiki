@@ -1,3 +1,20 @@
+# Items
+## Materials
+### Coal
+```
+[L] =S> [C]
+```
+`[L] Planks (of variety)`
+`[C] Coal`
+
+_By the assumed size of coal (charcoal), it shall be made more accessible._
+```
+[H] <=> [C]
+```
+`[H] Charcoal`
+`[C] Coal`
+
+_With the interchangeable use of coal and charcoal, this shall be done to facilitate compaction._
 # Tiles
 ## Layers / Carpets
 ### Carpets / Layers

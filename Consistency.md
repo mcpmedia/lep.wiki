@@ -16,6 +16,29 @@ _By the assumed size of coal (charcoal), it shall be made more accessible._
 
 _With the interchangeable use of coal and charcoal, this shall be done to facilitate compaction._
 # Tiles
+## Fences / Walls
+### Fences / Fence Gates
+```
+[A][B][A]
+[A][B][A] => 8 × [X]
+```
+`[A] Planks (of variety) / Nether Bricks`
+`[B] Stick / Nether Brick`
+`[X] Fence (of respective variety)`
+```
+[A][B][A]
+[A][B][A] => 8 × [X]
+```
+`[A] Stick`
+`[B] Planks (of variety)`
+`[X] Fence (of respective variety)`
+### Walls
+```
+[A][A][A]
+[A][A][A] => 8 × [X]
+```
+`[A] Material (of variety)`
+`[X] Wall (of respective variety)`
 ## Layers / Carpets
 ### Carpets / Layers
 ```

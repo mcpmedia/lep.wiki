@@ -93,12 +93,17 @@ _Seashells, mostly composed of calcium carbonate, shall be a source of the same 
 ```
 `[A] Cauldron / Minecart`
 `[X] Iron Ingot`
-### Armor Pieces
+### Armor and Tools
 ```
 [A] =S> [X]
 ```
-`[A] Iron / Golden Armor (of variety)`
+`[A] Iron / Golden / Netherite Armor (of variety)`
 `[X] Ingot (of respective variety)`
+```
+[A] =S> [X]
+```
+`[A] Netherite Tools (of variety)`
+`[X] Netherite Scrap`
 ```
 [A] =S> [X]
 ```

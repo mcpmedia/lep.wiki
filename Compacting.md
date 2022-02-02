@@ -46,8 +46,6 @@ _Wool seem to contain more of and offers a better compacting option for string._
 `[W] Nether Wart`
 
 _There shall be a way to compactly store nether wart, while harvesting from the nether shall not be overtuned._
-# Retrieval
-## Blocks
 ### Netherrack
 ```
 [A][A]
@@ -57,6 +55,8 @@ _There shall be a way to compactly store nether wart, while harvesting from the 
 `[X] Nether Brick`
 
 _With the abundance of netherrack, this can help compaction and balance resources._
+# Retrieval
+## Blocks
 ### Material Blocks
 ```
 [A] <=> 4 × [X]

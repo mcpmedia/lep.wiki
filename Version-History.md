@@ -1,4 +1,4 @@
-# v0 (Beta-Testing)
+# v0 (Beta)
 ## v0.1
 _Limited to Internal Testing_
 ### v0.1.0 for j1.18.1

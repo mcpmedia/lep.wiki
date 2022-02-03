@@ -1,5 +1,4 @@
-# Introduction
-## Basics
+## Introduction
 ### Description
 The Logical Enhancement Pack is a datapack designed for Minecraft (Java Edition), with the purpose to implement some logical enhancements into the existing gameplay.
 ### Structure

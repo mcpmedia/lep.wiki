@@ -8,3 +8,4 @@
 * **[Behavior Packs](https://github.com/mcpmedia/lep/wiki/Behavior-Packs)**
 * **[External Packs](https://github.com/mcpmedia/lep/wiki/External-Packs)**
 * **[Version History](https://github.com/mcpmedia/lep/wiki/Version-History)**
+* **[Frequently Asked Questions](https://github.com/mcpmedia/lep/wiki/Frequently-Asked-Questions)**

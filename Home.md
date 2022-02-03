@@ -1,19 +1,29 @@
-# Principles
-## Convenience
-### Compacting for Better Storage and Mobility
-## Logical Improvements
-### Proportionating
+# Introduction
+## Basics
+### Description
+The Logical Enhancement Pack is a datapack designed for Minecraft (Java Edition), with the purpose to implement some logical enhancements into the existing gameplay.
+### Structure
+LEP consists of the core pack, the behavior packs and some external packs. The core pack contains recipe modules, while the behavior packs contain scripts, along with external packs alter how the game behaves. Visit Contents for more information.
+### Usage
+### Support
+The LEP will only officially support the latest release versions of Minecraft (Java Edition), including its Paper server forks. Visit FAQ for more information.
+## Principles
+### Vanilla
+The pack is intended to supplement existing gameplay without completely transforming the vanilla experience.
+### Convenience
+Compacting for Better Storage and Mobility
+### Logical
+Redstone
+### Consistent
+Proportionating
 Carpets
-### Consistency
 Iron Trapdoors and Wooden Trapdoors
-## Eliminate Redundancies
-### Repurpose Dead-End Items
-### Better Composting
+### Diversity
+Repurpose Dead-End Items
+Better Composting
 ## Not Intended to Make the Game Easier
 ### No Reverse Crafting
 Despite the notion of convenience, there shall not be options to reverse craft everything, at least not without a penalty. 
-# Compromises
-### Enabled/Disabled Items
+## Compromises
 Charcoal / Bundle
-### Not Yet Better Composting
 Use of moss as an intermediate

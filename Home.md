@@ -1,5 +1,5 @@
 ## Introduction
-Please refer to (README)[].
+Please refer to [README](https://github.com/mcpmedia/lep-core/#readme).
 ## Principles
 ### Vanilla
 The pack is intended to supplement existing gameplay without completely transforming the vanilla experience.

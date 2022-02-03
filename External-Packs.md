@@ -1,4 +1,4 @@
-# Recommended for Single Player
+# Singleplayer
 ## VanillaTweaks
 ### Armor Statues
 ### Durability Ping
@@ -6,7 +6,7 @@
 ### More Mob Heads
 ### Silence Mobs
 ### Unlock All Recipes
-# Recommended for Multiplayer
+# Multiplayer
 ## VanillaTweaks
 ### AFK Display
 ### Anti-Enderman Grief
@@ -14,17 +14,11 @@
 _Prevents AFK players from allowing endermen to take away blocks in loaded chunks._
 ### Multiplayer Sleep
 ### Player Head Drops
-# Recommended for Maintenance
-## Vanilla Tweaks
+# Maintenance
+## VanillaTweaks
 ### Kill Empty Boats
 ### Real Time Clock
 ### Spectator Conduit Power
 ### Spectator Night Vision
 ### Track Raw Statistics
 ### Track Statistics
-# Pending
-## Custom
-### Rain Oxidation
-_Allows copper to oxidize 4-6 times faster when it is raining._
-### Not Too Expensive
-_Caps anvil repair costs at 33 levels to allow stacking enchantments, etc._

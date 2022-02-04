@@ -172,22 +172,30 @@ _Could be deactivated once eyes of ender are no longer needed._
 ```
 `[C] Chain`
 `[L] Chainmail Boots`
-## Repairing
-### Stripped Log
+## Wood Logs
+### Stripped
 ```
-   [B]
-[B][A][B] => [X]
-   [B]
+[A] + 2 × [B] => [X]
 ```
 `[A] Stripped Log / Stripped Stem (of variety)`
 `[B] Stick`
 `[X] Log / Stem (of respective variety)`
-### Barked Wood
 ```
-[B]
-[A] => [X]
-[B]
+[A] + 3 × [B] => [X]
+```
+`[A] Stripped Wood / Stripped Hyphae (of variety)`
+`[B] Stick`
+`[X] Wood / Hyphae (of respective variety)`
+### Bark
+```
+[A] + [B] => [X]
 ```
 `[A] Log / Stem (of variety)`
 `[B] Stick`
 `[X] Wood / Hyphae (of respective variety)`
+```
+[A]
+[A] => 2 × [X]
+```
+`[A] Wood / Hyphae (of variety)`
+`[X] Log / Stem (of respective variety)`

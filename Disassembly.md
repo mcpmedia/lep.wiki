@@ -61,7 +61,13 @@ _Can be ripped apart to remove enchantments, losing leather in the process, espe
 [A] => [X]
 ```
 `[A] Leather Armor (of variety)`
-`[X] Leather (of respective variety)`
+`[X] Leather`
+### Diamond Armor (Disabled)
+```
+[A] => [X]
+```
+`[A] Diamond Armor (of variety)`
+`[X] Diamond`
 # Breaking Down
 ## Calcium-Based
 ### Nautilus Shell

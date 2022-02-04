@@ -6,6 +6,8 @@
 ### More Mob Heads
 ### Silence Mobs
 ### Unlock All Recipes
+## TheDiamondPlayables
+### [Blacksmithing - No Too Expensive](https://www.planetminecraft.com/data-pack/blacksmithing-removes-too-expensive-repair-and-recycle-anvils-1-17x/)
 # Multiplayer
 ## VanillaTweaks
 ### AFK Display

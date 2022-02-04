@@ -105,6 +105,12 @@ _Crushed sugar cane is boiled and crystalized to become cane sugar, this also pr
 `[X] Ender Pearl`
 
 _Could be deactivated once eyes of ender are no longer needed._
+### Netherite Ingot
+```
+4 × [A] + 4 × [B] => [X]
+```
+`[A] Netherite Scrap`
+`[X] Gold Nugget`
 ## Tools
 ### Bundle
 ```

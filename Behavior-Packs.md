@@ -8,3 +8,5 @@ _Reduces chance of anvil breaking from making repairs, that from dropping unchan
 _Allows villagers to consume food in their inventory to heal up gradually._
 ## Nonabusive Trading (TBI)
 _Disallows villagers to drop their prices below 50% of original._
+## Experience Bottling (TBI)
+_Allows players to drink an empty water bottle to extract 7 XP for an experience bottle._

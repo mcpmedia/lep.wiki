@@ -172,7 +172,7 @@ _Could be deactivated once eyes of ender are no longer needed._
 ```
 `[C] Chain`
 `[L] Chainmail Boots`
-## Wood Logs
+## Wood Logs [TMP]
 ### Stripped
 ```
 [A] + 2 × [B] => [X]

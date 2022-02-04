@@ -128,7 +128,7 @@ _There is no reason for the methodologies of dark prismarine to be different fro
 [A][A]    /    [A][A] => 2 × [X]
 [A][A][A]   [A][A][A]
 ```
-`[A] Brick (of variety) / Nether Quartz / Nether Brick / Popped Chorus Fruit / Prismarine Shard`
+`[A] Brick / Nether Brick / Nether Quartz / Popped Chorus Fruit / Prismarine Shard`
 `[X] Stairs (of respective variety)`
 ```
 [A]               [A]

@@ -111,6 +111,29 @@ _Could be deactivated once eyes of ender are no longer needed._
 ```
 `[A] Netherite Scrap`
 `[X] Gold Nugget`
+## Foods
+### Golden Carrot
+```
+[A] + [B] => [X]
+```
+`[A] Carrot`
+`[B] Gold Nugget`
+`[X] Golden Carrot`
+### Golden Apples
+```
+[A] + [B] => [X]
+```
+`[A] Apple`
+`[B] Gold Nugget`
+`[X] Golden Apple`
+### Golden Apples
+```
+[A] + [B] + [C] => [X]
+```
+`[A] Apple`
+`[B] Gold Block`
+`[C] Bottle of Enchanting`
+`[X] Enchanted Golden Apple`
 ## Tools
 ### Bundle
 ```

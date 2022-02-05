@@ -137,11 +137,31 @@ _There is no reason for the methodologies of dark prismarine to be different fro
 ```
 `[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety) `
 `[X] Stairs (of respective variety)`
+```
+[A]         [A]
+[A][A] / [A][A] => [X]
+```
+`[A] Brick (of variety) / Nether Quartz / Nether Brick / Popped Chorus Fruit / Prismarine Shard`
+`[X] Stairs (of respective variety)`
+```
+[A]         [A]
+[A][A] / [A][A] => 4 × [X]
+```
+`[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety)`
+`[X] Stairs (of respective variety)`
 ### Slabs
 ```
 [A][A][A] / [A][A][A] => 6 × [X]
 ```
 `[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety) `
 `[X] Slab (of respective variety)`
-
-_See [Compacting: Mini Crafting](https://github.com/mcpmedia/lep/wiki/Compacting#mini-crafting) for additional recipes._
+```
+[A][A] / [A][A] => [X]
+```
+`[A] Brick (of variety) / Nether Quartz / Nether Brick / Popped Chorus Fruit / Prismarine Shard`
+`[X] Slab (of respective variety)`
+```
+[A][A] / [A][A] => 4 × [X]
+```
+`[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety)`
+`[X] Slab (of respective variety)`

@@ -17,6 +17,5 @@ Better Composting
 ## Not Intended to Make the Game Easier
 ### No Reverse Crafting
 Despite the notion of convenience, there shall not be options to reverse craft everything, at least not without a penalty. 
-## Compromises
-Charcoal / Bundle
-Use of moss as an intermediate
+## Licensing
+LEP is created and maintained by [McPlayerTeam](https://github.com/mcplayerteam) and published via [MCP Media](https://github.com/mcpmedia).

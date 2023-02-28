@@ -1,3 +1,15 @@
+## Armor Statues (VanillaTweaks)
+## Fast Leaf Decay (VanillaTweaks)
+## More Mob Heads (VanillaTweaks)
+## Silence Mobs (VanillaTweaks)
+## Unlock All Recipes (VanillaTweaks)
+## Anti-Enderman Grief (VanillaTweaks)
+_Prevents AFK players from allowing endermen to take away blocks in loaded chunks._
+## Dragon Drops (VanillaTweaks)
+## Multiplayer Sleep (VanillaTweaks)
+## Player Head Drops (VanillaTweaks)
+## Track Raw Statistics (VanillaTweaks)
+## Track Statistics (VanillaTweaks)
 ## Rain Oxidation (TBI)
 _Allows copper to oxidize 4-6 times faster when it is raining._
 ## Integrated Enchantments (TBI)

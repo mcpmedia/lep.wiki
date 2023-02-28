@@ -5,6 +5,7 @@
 [A] + [B] => 4 * [X]
 ```
 `[A] Planks / Stone (of variety)`
+`[B] Redstone`
 `[X] Button (of respective variety)`
 
 _Redstone shall be involved, and this prevents accidental crafting._
@@ -13,11 +14,13 @@ _Redstone shall be involved, and this prevents accidental crafting._
 [A][B][A] => 2 * [X]
 ```
 `[A] Planks / Stone (of variety)`
+`[B] Redstone`
 `[X] Pressure Plate (of respective variety)`
 ```
 [A][B][A] => [X]
 ```
 `[A] Iron Ingot / Gold Ingot`
+`[B] Redstone`
 `[X] Pressure Plate (of respective variety)`
 ### Lever
 ```

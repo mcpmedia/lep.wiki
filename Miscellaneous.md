@@ -127,7 +127,7 @@ _Could be deactivated once eyes of ender are no longer needed._
 [A] + [B] => [X]
 ```
 `[A] Apple`
-`[B] Gold Nugget`
+`[B] Gold Ingot`
 `[X] Golden Apple`
 ### Golden Apples
 ```

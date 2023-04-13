@@ -27,7 +27,7 @@ _With the interchangeable use of coal and charcoal, this shall be done to facili
 `[X] Fence (of respective variety)`
 ```
 [A][B][A]
-[A][B][A] => 8 × [X]
+[A][B][A] => 4 × [X]
 ```
 `[A] Stick`
 `[B] Planks (of variety)`

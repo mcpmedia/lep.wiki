@@ -178,23 +178,23 @@ _Could be deactivated once eyes of ender are no longer needed._
 ## Wood Logs [TMP]
 ### Stripped
 ```
-[A] + 2 × [B] => [X]
+[A] + [B] => [X]
 ```
 `[A] Stripped Log / Stripped Stem (of variety)`
-`[B] Stick`
+`[B] Bonemeal`
 `[X] Log / Stem (of respective variety)`
 ```
-[A] + 3 × [B] => [X]
+[A] + [B] => [X]
 ```
 `[A] Stripped Wood / Stripped Hyphae (of variety)`
-`[B] Stick`
+`[B] Bonemeal`
 `[X] Wood / Hyphae (of respective variety)`
 ### Bark
 ```
 [A] + [B] => [X]
 ```
 `[A] Log / Stem (of variety)`
-`[B] Stick`
+`[B] Bonemeal`
 `[X] Wood / Hyphae (of respective variety)`
 ```
 [A]

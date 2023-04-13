@@ -14,6 +14,15 @@
 `[B] Blue Ice`
 
 _The benefits of upgraded versions do not justify for the materials required, and the compaction options are already sufficient._
+### Stones
+```
+[C][C]
+[C][C] <=> [D]
+```
+`[C] Cobblestone`
+`[D] Cobbled Deepslate`
+
+_Provides a way to store cobblestone more efficiently, also disallowing cobbled deepslate to be used for stone tools._
 ### Sticks
 ```
 [S]   [S]

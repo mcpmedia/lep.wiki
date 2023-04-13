@@ -31,11 +31,11 @@ _With the interchangeable use of coal and charcoal, this shall be done to facili
 ```
 `[A] Stick`
 `[B] Planks (of variety)`
-`[X] Fence (of respective variety)`
+`[X] Fence Gates (of respective variety)`
 ### Walls
 ```
 [A][A][A]
-[A][A][A] => 8 × [X]
+[A][A][A] => 12 × [X]
 ```
 `[A] Material (of variety)`
 `[X] Wall (of respective variety)`

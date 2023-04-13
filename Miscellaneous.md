@@ -120,7 +120,7 @@ _Could be deactivated once eyes of ender are no longer needed._
 [A] + [B] => [X]
 ```
 `[A] Carrot`
-`[B] Gold Nugget`
+`[B] Gold Ingot`
 `[X] Golden Carrot`
 ### Golden Apples
 ```
@@ -131,11 +131,12 @@ _Could be deactivated once eyes of ender are no longer needed._
 `[X] Golden Apple`
 ### Golden Apples
 ```
-[A] + [B] + [C] => [X]
+[B][B][B]
+[B][A][B] => [X]
+[B][B][B]
 ```
 `[A] Apple`
 `[B] Gold Block`
-`[C] Bottle of Enchanting`
 `[X] Enchanted Golden Apple`
 ## Tools
 ### Bundle

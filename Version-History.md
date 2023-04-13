@@ -10,3 +10,7 @@ Released 2022-02-04
 ## v0.2
 ### v0.2.0 for j1.19.3
 Released 2023-02-29
+### v0.2.1 for j1.19.4
+Released 2023-04-11
+### v0.2.2 for j1.19.4
+Released 2023-04-12

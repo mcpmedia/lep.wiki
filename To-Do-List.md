@@ -2,6 +2,8 @@
 ## Chiselling Stonecutter
 Make it so that all variants of each stone block/stair/slab can be converted back and forth using the stone cutter.
 ### Behaviours
+## Armor Statues (VanillaTweaks)
+## More Mob Heads (VanillaTweaks)
 ## Fast Leaf Decay (VanillaTweaks)
 ## Silence Mobs (VanillaTweaks)
 ## Unlock All Recipes (VanillaTweaks)
@@ -25,5 +27,3 @@ _Disallows villagers to drop their prices below 50% of original._
 _Allows players to drink an empty water bottle to extract 7 XP for an experience bottle._
 ### External Packs
 Integrate external packs as follows:
-## Armor Statues (VanillaTweaks)
-## More Mob Heads (VanillaTweaks)

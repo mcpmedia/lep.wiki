@@ -5,6 +5,7 @@
 ```
 `[A] Ore (of variety)`
 `[X] Mineral (of respective variety)`
+
 _Other blasting recipes have been disabled as they pose no purpose._
 # Dismantling
 ## Tools

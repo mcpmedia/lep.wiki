@@ -41,7 +41,37 @@ _Redstone shall be involved, and this prevents accidental crafting._
 `[X] Lever`
 
 _A redstone torch shall be involved in the making of a toggleable permanent signal source._
-## Dispensers
+## Signal Trasmitters
+### Redstone Repeater
+```
+[T][R][T]
+[S][S][S] => 4 × [X]
+```
+`[T] Redstone Touch`
+`[R] Redstone`
+`[S] Smooth Stone Slab`
+`[X] Redstone Repeater`
+### Redstone Comparator
+```
+   [T]
+[T][Q][T] => 4 × [X]
+[S][S][S]
+```
+`[T] Redstone Touch`
+`[Q] Nether Quartz`
+`[S] Smooth Stone Slab`
+`[X] Redstone Comparator`
+## Utilities
+### Hopper
+```
+[I]   [I]
+[I][C][I] => 4 × [X]
+   [I]
+```
+`[I] Iron Ingot`
+`[C] Chest`
+`[X] Hopper`
+### Dispenser
 ```
 [A] + [B] => [X]
 ```

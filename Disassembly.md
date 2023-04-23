@@ -1,3 +1,11 @@
+# Blasting
+## Ore Doubling
+```
+[A] =B> 2 × [X]
+```
+`[A] Ore (of variety)`
+`[X] Mineral (of respective variety)`
+_Other blasting recipes have been disabled as they pose no purpose._
 # Dismantling
 ## Tools
 ### Saddle

@@ -11,15 +11,15 @@
 `[A] Nether Gold Ore / Lapis Lazuli Ore (of variety)`
 `[X] Gold Nugget / Lapis Lazuli`
 ```
-[A] =B> 6 × [X]
-```
-`[A] Lapis Lazuli Ore (of variety)`
-`[X] Lapis Lazuli`
-```
 [A] =B> [X]
 ```
 `[A] Nether Gold Ore`
 `[X] Gold Ingot`
+```
+[A] =B> 6 × [X]
+```
+`[A] Lapis Lazuli Ore (of variety)`
+`[X] Lapis Lazuli`
 
 _Other blasting recipes have been disabled as they pose no purpose._
 # Dismantling

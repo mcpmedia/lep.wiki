@@ -1,6 +1,6 @@
 * **[Home](https://github.com/mcpmedia/lep/wiki)**
 * Contents
-  * **[Core Pack](https://github.com/mcpmedia/lep/wiki/Core-Pack)**
+  * **Recipes**
     * [Compacting](https://github.com/mcpmedia/lep/wiki/Compacting)
     * [Composting](https://github.com/mcpmedia/lep/wiki/Composting)
     * [Consistency](https://github.com/mcpmedia/lep/wiki/Consistency)

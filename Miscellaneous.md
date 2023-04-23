@@ -42,7 +42,7 @@ _Redstone shall be involved, and this prevents accidental crafting._
 
 _A redstone torch shall be involved in the making of a toggleable permanent signal source._
 ## Signal Trasmitters
-### Redstone Repeater
+### Repeater
 ```
 [T][R][T]
 [S][S][S] => 4 × [X]
@@ -50,8 +50,8 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 `[T] Redstone Touch`
 `[R] Redstone`
 `[S] Smooth Stone Slab`
-`[X] Redstone Repeater`
-### Redstone Comparator
+`[X] Repeater`
+### Comparator
 ```
    [T]
 [T][Q][T] => 4 × [X]
@@ -60,7 +60,7 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 `[T] Redstone Touch`
 `[Q] Nether Quartz`
 `[S] Smooth Stone Slab`
-`[X] Redstone Comparator`
+`[X] Comparator`
 ## Utilities
 ### Hopper
 ```

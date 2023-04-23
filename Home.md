@@ -16,6 +16,6 @@ Repurpose Dead-End Items
 Better Composting
 ## Not Intended to Make the Game Easier
 ### No Reverse Crafting
-Despite the notion of convenience, there shall not be options to reverse craft everything, at least not without a penalty. 
+Despite the notion of convenience, there shall not be options to straight-up reverse craft everything, at least not without a penalty. 
 ## Licensing
 LEP is created, owned and maintained by [McPlayerTeam](https://github.com/mcplayerteam) and published via [MCP Media](https://github.com/mcpmedia). For more information, please go to our Discord (TBI).

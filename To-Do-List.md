@@ -1,7 +1,7 @@
-### Recipes
+# Recipes
 ## Chiselling Stonecutter
 Make it so that all variants of each stone block/stair/slab can be converted back and forth using the stone cutter.
-### Behaviours
+# Behaviours
 ## Armor Statues (VanillaTweaks)
 ## More Mob Heads (VanillaTweaks)
 ## Fast Leaf Decay (VanillaTweaks)

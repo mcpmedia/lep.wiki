@@ -92,6 +92,15 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 ```
 `[A] Dispenser`
 `[X] Dropper`
+# Blasting
+## Raw Metal Blocks
+### Sticks
+```
+[A] =B> [X]
+```
+`[A] Raw Metal Block (of variety)`
+`[X] Metal Block (of respective variety)`
+_All other blasting recipes have been disabled as they serve no purpose._
 # Others
 ## Materials
 ### Sticks

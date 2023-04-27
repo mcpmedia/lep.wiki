@@ -1,27 +1,3 @@
-# Smelting and Blasting
-## Ore Doubling
-```
-[A] =B> 2 × [X]
-```
-`[A] Ore (of variety)`
-`[X] Metal Mineral (of respective variety)`
-```
-[A] =S> 3 × [X]
-```
-`[A] Nether Gold Ore / Lapis Lazuli Ore (of variety)`
-`[X] Gold Nugget / Lapis Lazuli`
-```
-[A] =B> [X]
-```
-`[A] Nether Gold Ore`
-`[X] Gold Ingot`
-```
-[A] =B> 6 × [X]
-```
-`[A] Lapis Lazuli Ore (of variety)`
-`[X] Lapis Lazuli`
-
-_Other blasting recipes have been disabled as they pose no purpose._
 # Dismantling
 ## Tools
 ### Saddle

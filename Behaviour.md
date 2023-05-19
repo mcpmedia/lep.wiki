@@ -5,7 +5,9 @@ Make it so that everything drop a reasonable amount scalable by enchantments.
 ### Melon
 Melon always drops 4 slices when chopped without the Silk Touch enchantment.
 ### Wheat
-Wheat crop drops up to 3 wheat with the Fortune enchantment
+Wheat crop drops up to 3 wheat with the Fortune enchantment.
+## Eco-Composting (Implemented as Recipe)
+Allows more organic items to be composted.
 ## More Mob Heads (From VanillaTweaks)
 Allow mob heads to drop from mobs scaling with the Looting enchantment.
 ## Fast Leaf Decay (From VanillaTweaks)

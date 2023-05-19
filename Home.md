@@ -17,4 +17,4 @@ Better Composting
 ### No Reverse Crafting
 Despite the notion of convenience, there shall not be options to straight-up reverse craft everything, at least not without a penalty. 
 ## Licensing
-LEP is created, owned and maintained by [McPlayerTeam](https://github.com/mcplayerteam) and published via [MCP Media](https://github.com/mcpmedia).
+LEP is created, owned and maintained by [MCP Media](https://github.com/mcpmedia).

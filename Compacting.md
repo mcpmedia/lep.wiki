@@ -110,3 +110,9 @@ _With the abundance of netherrack, this can help compaction and balance resource
 ```
 `[B] Copper Block (of variety)`
 `[C] Copper Ingot`
+### Glowstone Dust
+```
+[G] => 4 × [D]
+```
+`[G] Glowstone`
+`[D] Glowstone Dust`

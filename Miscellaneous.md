@@ -1,3 +1,4 @@
+
 # Redstone
 ## Signal Emitters
 ### Buttons
@@ -147,6 +148,13 @@ _Crushed sugar cane is boiled and crystalized to become cane sugar, this also pr
 `[X] Ender Pearl`
 
 _Could be deactivated once eyes of ender are no longer needed._
+### Glow Ink Sac
+```
+[A] + [B] => [X]
+```
+`[A] Glowstone Dust`
+`[A] Ink Sac`
+`[X] Glow Ink Sac`
 ### Packed Mud
 ```
 [A] + [B] => [X]

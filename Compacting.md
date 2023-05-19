@@ -1,3 +1,4 @@
+
 # Options
 ### Ice
 ```
@@ -33,6 +34,19 @@ _Provides a way to store cobblestone more efficiently, also disallowing cobbled 
 `[L] Ladder`
 
 _The scarcity of sticks is addressed by the increased quantity of its production._
+### Bone
+```
+[B] 
+[B] / [B][B][B] => [L]
+[B]
+```
+`[B] Bone`
+`[L] Bone Block`
+```
+[W] => 9 × [S]
+```
+`[W] Wool (of variety)`
+`[S] String`
 ### String
 ```
 9 × [S] => [W]

@@ -6,6 +6,6 @@
     * [Consistency](https://github.com/mcpmedia/lep/wiki/Consistency)
     * [Disassembly](https://github.com/mcpmedia/lep/wiki/Disassembly)
     * [Miscellaneous](https://github.com/mcpmedia/lep/wiki/Miscellaneous)
-  * [Behaviors](https://github.com/mcpmedia/lep/wiki/Behaviors)
+  * [Behaviour](https://github.com/mcpmedia/lep/wiki/Behaviour)
 * **[Frequently Asked Questions](https://github.com/mcpmedia/lep/wiki/Frequently-Asked-Questions)**
 * **[Version History](https://github.com/mcpmedia/lep/wiki/Version-History)**

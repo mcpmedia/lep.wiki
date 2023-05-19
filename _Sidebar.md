@@ -1,5 +1,5 @@
 * **[L.E.P.](https://github.com/mcpmedia/lep/wiki)**
-  * Recipes
+  * [Recipes](https://github.com/mcpmedia/lep/wiki/Recipes)
     * [Compacting](https://github.com/mcpmedia/lep/wiki/Compacting)
     * [Composting](https://github.com/mcpmedia/lep/wiki/Composting)
     * [Consistency](https://github.com/mcpmedia/lep/wiki/Consistency)

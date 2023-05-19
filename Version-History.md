@@ -14,3 +14,7 @@ Released 2023-02-29
 Released 2023-04-11
 ### v0.2.2 for j1.19.4
 Released 2023-04-12
+### v0.2.2 for j1.19.4
+Released 2023-04-12
+### v0.2.4 for j1.19.4
+Released 2023-05-19

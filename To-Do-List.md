@@ -1,6 +1,8 @@
 # Recipes
 ### Chiselling Stonecutter
 Make it so that all variants of each stone block/stair/slab can be converted back and forth using the stone cutter.
+### Fair Drops
+Make it so that all blocks drop a reasonable amount scaled by enchantments.
 # Behaviours
 ### More Mob Heads (from VanillaTweaks)
 ### Fast Leaf Decay (from VanillaTweaks)

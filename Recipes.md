@@ -109,7 +109,6 @@ _There is no reason for the methodologies of dark prismarine to be different fro
 `[X] Stairs (of respective variety)`
 ### Slabs
 ```
-```
 [A][A][A] / [A][A][A] => 6 × [X]
 ```
 `[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety) `

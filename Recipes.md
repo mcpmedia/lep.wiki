@@ -278,5 +278,30 @@ Lossy extraction of primary material
 Redstone-related changes
 ## Simplification
 Eliminates unnecessary complications
+### Coal
+```
+[L] =S> [C]
+```
+`[L] Log (of variety)`
+`[C] Coal`
+```
+[H] => [C]
+```
+`[H] Charcoal`
+`[C] Coal`
+### Mossy Stone
+```
+[M] + [S] => 2 × [R]
+```
+`[M] Moss Block`
+`[B] Stone (of variety)`
+`[R] Mossy Stone Stone (of variety)`
+### Red Nether Bricks
+```
+[W] + [B] => 2 × [R]
+```
+`[W] Nether Wart Block`
+`[B] Nether Bricks`
+`[R] Red Nether Bricks`
 ## Stonecutting
 Amount adjustment and universal stonecutting.

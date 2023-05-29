@@ -69,13 +69,7 @@ _Wool seem to contain more of and offers a better compacting option for string._
 `[W] Nether Wart`
 
 _There shall be a way to compactly store nether wart, while harvesting from the nether shall not be overtuned._
-### Netherrack
-```
-[A]=> [X]
-```
-`[A] Netherrack`
-`[X] Nether Brick`
-### Netherrack
+### Nether Brick
 ```
 [A]=> [X]
 ```

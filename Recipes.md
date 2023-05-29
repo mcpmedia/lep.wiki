@@ -73,12 +73,11 @@ _Wool seem to contain more of and offers a better compacting option for string._
 _There shall be a way to compactly store nether wart, while harvesting from the nether shall not be overtuned._
 ### Nether Brick
 ```
-[A]=> [X]
+[A][A]
+[A][A] => [X]
 ```
-`[A] Netherrack`
-`[X] Nether Brick`
-# Retrieval
-## Blocks
+`[A] Netherrack / Nether Brick`
+`[X] Nether Bricks`
 ### Material Blocks
 ```
 [A] <=> 4 × [X]
@@ -97,12 +96,6 @@ _There shall be a way to compactly store nether wart, while harvesting from the 
 ```
 `[A] Bricks Stairs (of variety) / Nether Quartz Stairs (of variety) / Purpur Stairs / Prismarine Stairs (of variety)`
 `[X] Material (of respective variety)`
-### Carpets / Layers
-```
-8 × [C] => [X]
-```
-`[C] Carpet / Layer (of variety)`
-`[X] Moss Block / Snow Block / Wool Block (of respective variety)`
 ### Copper
 ```
 [B] => 9 × [C]
@@ -121,6 +114,14 @@ Composting of more organic materials.
 Implements more recipes into 2×2 format
 ## Recovery
 Lossy extraction of primary material
+### Carpets / Layers
+```
+[C][C][C]
+[C][C][C] => [X]
+[C][C][C]
+```
+`[C] Carpet / Layer (of variety)`
+`[X] Moss Block / Snow Block / Wool Block (of respective variety)`
 ## Redstone
 Redstone-related changes
 ## Simplification

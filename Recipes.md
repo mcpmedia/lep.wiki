@@ -1,5 +1,5 @@
 ## Balance
-Primarily for adjusting output amounts
+Adjustments for input and output amounts
 ### Fences / Fence Gates
 ```
 [A][B][A]

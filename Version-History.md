@@ -1,5 +1,7 @@
 # v0 (Pre-Release)
 ## v0.2
+### v0.2.5 for j1.19.4
+Released 2023-05-29
 ### v0.2.4 for j1.19.4
 Released 2023-05-19
 ### v0.2.3 for j1.19.4

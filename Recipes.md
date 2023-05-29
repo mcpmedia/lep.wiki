@@ -1,10 +1,16 @@
-## [Compacting](https://github.com/mcpmedia/lep/wiki/Compacting)
-To allow for easier compacting of resources and storage management.
-## [Composting](https://github.com/mcpmedia/lep/wiki/Composting)
-To allow for composting of more organic materials.
-## [Consistency](https://github.com/mcpmedia/lep/wiki/Consistency)
-To make more sense and align more with the real world.
-## [Disassembly](https://github.com/mcpmedia/lep/wiki/Disassembly)
-To reutilize dead-end items and retrieving materials.
-## [Miscellaneous](https://github.com/mcpmedia/lep/wiki/Miscellaneous)
-To add certain additional features.
+## Balance
+Primarily for adjusting output amounts
+## Compacting
+Lossless exchanges for better inventory management
+## Composting (Temporary)
+Composting of more organic materials.
+## Mini-Crafting
+Implements more recipes into 2×2 format
+## Recovery
+Lossy extraction of primary material
+## Redstone
+Redstone-related changes
+## Simplification
+Eliminates unnecessary complications
+## Stonecutting
+Amount adjustment and universal stonecutting.

@@ -39,7 +39,7 @@ _The scarcity of sticks is addressed by the increased quantity of its production
 ### Bone
 ```
 [B] 
-[B] / [B][B][B] => [L]
+[B] / [B][B][B] <=> [L]
 [B]
 ```
 `[B] Bone`

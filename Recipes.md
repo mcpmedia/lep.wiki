@@ -15,8 +15,6 @@ Lossless exchanges for better inventory management
 ```
 `[P] Packed Ice`
 `[B] Blue Ice`
-
-_The benefits of upgraded versions do not justify for the materials required, and the compaction options are already sufficient._
 ### Stones
 ```
 [C][C]
@@ -35,7 +33,7 @@ _Provides a way to store cobblestone more efficiently, also disallowing cobbled 
 `[S] Stick`
 `[L] Ladder`
 
-_The scarcity of sticks is addressed by the increased quantity of its production._
+_The scarcity of sticks is addressed by increased output amount._
 ### Bone
 ```
 [B] 
@@ -60,8 +58,6 @@ _The scarcity of sticks is addressed by the increased quantity of its production
 ```
 `[W] Wool (of variety)`
 `[S] String`
-
-_Wool seem to contain more of and offers a better compacting option for string._
 ### Nether Wart
 ```
 [B][B]
@@ -109,7 +105,19 @@ _There shall be a way to compactly store nether wart, while harvesting from the 
 `[G] Glowstone`
 `[D] Glowstone Dust`
 ## Composting (Temporary)
-Composting of more organic materials.
+Composting of dead-end organic materials.
+### Meats
+```
+[A] => 2 * [M]
+```
+`[A] Rotten Flesh / Pufferfish / Tropical Fish`
+`[M] Moss Carpet`
+### Organs
+```
+[A] => [M]
+```
+`[A] Spider Eye / Fermented Spider Eye / Rabbit's Foot`
+`[M] Moss Carpet`
 ## Mini-Crafting
 Implements more recipes into 2×2 format
 ## Recovery

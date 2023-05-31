@@ -440,20 +440,15 @@ Eliminates unnecessary complications
 ```
 `[H] Charcoal`
 `[C] Coal`
-### Mossy Stone
-```
-[M] + [S] => 2 × [R]
-```
-`[M] Moss Block`
-`[B] Stone (of variety)`
-`[R] Mossy Stone Stone (of variety)`
 ### Red Nether Bricks
 ```
-[W] + [B] => 2 × [R]
+[W] + [B] => [R]
 ```
 `[W] Nether Wart Block`
 `[B] Nether Bricks`
 `[R] Red Nether Bricks`
+
+_To be consistent with mossy stone._
 ### Golden Carrot
 ```
 [A] + [B] => [X]

@@ -367,13 +367,6 @@ _Can be ripped apart to remove enchantments, losing leather in the process, espe
 ```
 `[A] Dead Bush`
 `[X] Sticks`
-### Vines
-```
-[A] => 2 × [X]
-```
-`[A] Vines / Glow Lichen / Glow Berries`
-`[X] String`
-## Salvaging
 ### Horse Armor
 ```
 [A] => [X]
@@ -406,15 +399,12 @@ _Seashells, mostly composed of calcium carbonate, shall be a source of the same 
 ```
 `[A] Feather`
 `[X] Bonemeal`
-## Metal Melting
-## Heavy Items
 ### Anvils
 ```
 [A] =S> [X]
 ```
 `[A] Anvil / Damaged Anvil / Very Damaged Anvil`
 `[X] Iron Block`
-## Light Items
 ### Cauldrons / Minecarts
 ```
 [A] =S> [X]
@@ -488,7 +478,6 @@ _Redstone shall be involved, and this prevents accidental crafting._
 `[X] Lever`
 
 _A redstone torch shall be involved in the making of a toggleable permanent signal source._
-## Signal Trasmitters
 ### Repeater
 ```
 [T][R][T]
@@ -508,7 +497,6 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 `[Q] Nether Quartz`
 `[S] Smooth Stone Slab`
 `[X] Comparator`
-## Utilities
 ### Hopper
 ```
 [I]   [I]

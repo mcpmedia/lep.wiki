@@ -278,8 +278,8 @@ _There shall be a way to compactly store nether wart, while harvesting from the 
 ```
 `[G] Glowstone`
 `[D] Glowstone Dust`
-## Composting (Temporary)
-Composting of dead-end organic materials.
+## Composting
+Recycling of dead-end organic materials.
 ### Meats
 ```
 [A] => 2 * [M]

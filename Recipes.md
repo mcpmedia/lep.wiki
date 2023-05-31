@@ -13,7 +13,7 @@ Make things more renewable especially for a multiplayer server.
 ```
 `[A] Rabbit Hides`
 `[X] Leather`
-### Eye of Ender
+### Ender Pearl
 ```
 [A] => [X]
 ```

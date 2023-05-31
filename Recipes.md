@@ -349,5 +349,68 @@ Eliminates unnecessary complications
 `[A] Apple`
 `[B] Gold Block`
 `[X] Enchanted Golden Apple`
+
+### Bundle
+```
+[A][B][A]
+[B]   [B] => [X]
+[B][B][B]
+```
+`[A] String`
+`[B] Leather`
+`[X] Bundle`
+### Chainmail
+```
+[C][C][C]
+[C]   [C] => [H]
+```
+`[C] Chain`
+`[H] Chainmail Helmet`
+```
+[C]   [C]
+[C][C][C] => [P]
+[C][C][C]
+```
+`[C] Chain`
+`[P] Chainmail Chestplate`
+```
+[C][C][C]
+[C]   [C] => [L]
+[C]   [C]
+```
+`[C] Chain`
+`[L] Chainmail Leggings`
+```
+[C]   [C]
+[C]   [C] => [B]
+```
+`[C] Chain`
+`[L] Chainmail Boots`
+### Stripped
+```
+[A] + [B] => [X]
+```
+`[A] Stripped Log / Stripped Stem (of variety)`
+`[B] Bonemeal`
+`[X] Log / Stem (of respective variety)`
+```
+[A] + [B] => [X]
+```
+`[A] Stripped Wood / Stripped Hyphae (of variety)`
+`[B] Bonemeal`
+`[X] Wood / Hyphae (of respective variety)`
+### Bark
+```
+[A] + [B] => [X]
+```
+`[A] Log / Stem (of variety)`
+`[B] Bonemeal`
+`[X] Wood / Hyphae (of respective variety)`
+```
+[A]
+[A] => 2 × [X]
+```
+`[A] Wood / Hyphae (of variety)`
+`[X] Log / Stem (of respective variety)`
 ## Stonecutting
 Amount adjustment and universal stonecutting.

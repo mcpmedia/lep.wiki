@@ -1,5 +1,41 @@
+## Accessibility
+Make things more renewable especially for a multiplayer server.
+### Glow Ink Sac
+```
+[A] + [B] => [X]
+```
+`[A] Glowstone Dust`
+`[A] Ink Sac`
+`[X] Glow Ink Sac`
+### Leather
+```
+2 × [A] => [X]
+```
+`[A] Rabbit Hides`
+`[X] Leather`
+### Eye of Ender
+```
+[A] => [X]
+```
+`[A] Eye of Ender`
+`[X] Ender Pearl`
+
+_Could be deactivated once eyes of ender are no longer needed._
 ## Balance
 Adjustments for input costs and output amounts
+### Sticks
+```
+[A]
+[A] => 8 × [X]
+```
+`[A] Planks (of variety)`
+`[X] Stick`
+```
+[A]
+[A] => 4 × [X]
+```
+`[A] Bamboo`
+`[X] Stick`
 ### Packed Mud
 ```
 [A] + [B] => [X]
@@ -291,9 +327,100 @@ Lossy extraction of primary material
 `[X] Moss Block / Snow Block / Wool Block (of respective variety)`
 ## Redstone
 Redstone-related changes
+### Buttons
+```
+[A] + [B] => 4 * [X]
+```
+`[A] Planks / Stone (of variety)`
+`[B] Redstone`
+`[X] Button (of respective variety)`
+
+_Redstone shall be involved, and this prevents accidental crafting._
+### Pressure Plates
+```
+[A][B][A] => 2 * [X]
+```
+`[A] Planks / Stone (of variety)`
+`[B] Redstone`
+`[X] Pressure Plate (of respective variety)`
+```
+[A][B][A] => [X]
+```
+`[A] Iron Ingot / Gold Ingot`
+`[B] Redstone`
+`[X] Pressure Plate (of respective variety)`
+### Lever
+```
+[A]
+[B] => [X]
+```
+`[A] Redstone Torch`
+`[B] Cobblestone (of variety)`
+`[X] Lever`
+```
+[A]
+[B] => [X]
+[C]
+```
+`[A] Redstone`
+`[B] Stick`
+`[C] Cobblestone (of variety)`
+`[X] Lever`
+
+_A redstone torch shall be involved in the making of a toggleable permanent signal source._
+## Signal Trasmitters
+### Repeater
+```
+[T][R][T]
+[S][S][S] => 4 × [X]
+```
+`[T] Redstone Touch`
+`[R] Redstone`
+`[S] Smooth Stone Slab`
+`[X] Repeater`
+### Comparator
+```
+   [T]
+[T][Q][T] => 4 × [X]
+[S][S][S]
+```
+`[T] Redstone Touch`
+`[Q] Nether Quartz`
+`[S] Smooth Stone Slab`
+`[X] Comparator`
+## Utilities
+### Hopper
+```
+[I]   [I]
+[I][C][I] => 4 × [X]
+   [I]
+```
+`[I] Iron Ingot`
+`[C] Chest`
+`[X] Hopper`
+### Dispenser
+```
+[A] + [B] => [X]
+```
+`[A] Dropper`
+`[B] Bow`
+`[X] Dispenser`
+```
+   [B][C]   [C][B]
+[B][A][C] / [C][A][B] => [X]
+   [B][C]   [C][B]
+```
+`[A] Dropper`
+`[B] Stick`
+`[C] String`
+`[X] Dispenser`
+```
+[A] =S> [X]
+```
+`[A] Dispenser`
+`[X] Dropper`
 ## Simplification
 Eliminates unnecessary complications
-
 ### Netherite Ingot
 ```
    [N]   
@@ -412,5 +539,20 @@ Eliminates unnecessary complications
 ```
 `[A] Wood / Hyphae (of variety)`
 `[X] Log / Stem (of respective variety)`
+### Sugar
+```
+[C] =S> [S]
+```
+`[C] Sugar Cane`
+`[S] Sugar`
+
+_Crushed sugar cane is boiled and crystalized to become cane sugar, this also prevents accidental crafting._
+### Sticks
+```
+[A] =B> [X]
+```
+`[A] Raw Metal Block (of variety)`
+`[X] Metal Block (of respective variety)`
+_All other blasting recipes have been disabled as they serve no purpose._
 ## Stonecutting
 Amount adjustment and universal stonecutting.

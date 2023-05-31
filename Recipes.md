@@ -1,5 +1,14 @@
 ## Balance
-Adjustments for input and output amounts
+Adjustments for input costs and output amounts
+### Packed Mud
+```
+[A] + [B] => [X]
+```
+`[A] Mud`
+`[B] Leaves (of variety) / Coral Block (of variety)`
+`[X] Packed Mud`
+
+_Wheat is too expensive and unnecessary for this purpose._
 ### Fences / Fence Gates
 ```
 [A][B][A]
@@ -284,6 +293,15 @@ Lossy extraction of primary material
 Redstone-related changes
 ## Simplification
 Eliminates unnecessary complications
+
+### Netherite Ingot
+```
+   [N]   
+[N][G][N] => [X]
+   [N]   
+```
+`[N] Netherite Scrap`
+`[G] Gold Ingot`
 ### Coal
 ```
 [L] =S> [C]
@@ -309,5 +327,27 @@ Eliminates unnecessary complications
 `[W] Nether Wart Block`
 `[B] Nether Bricks`
 `[R] Red Nether Bricks`
+### Golden Carrot
+```
+[A] + [B] => [X]
+```
+`[A] Carrot`
+`[B] Gold Ingot`
+`[X] Golden Carrot`
+### Golden Apples
+```
+[A] + [B] => [X]
+```
+`[A] Apple`
+`[B] Gold Ingot`
+`[X] Golden Apple`
+```
+[B][B][B]
+[B][A][B] => [X]
+[B][B][B]
+```
+`[A] Apple`
+`[B] Gold Block`
+`[X] Enchanted Golden Apple`
 ## Stonecutting
 Amount adjustment and universal stonecutting.

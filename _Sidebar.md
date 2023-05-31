@@ -20,11 +20,11 @@
     * [Recipes Unlock](https://github.com/mcpmedia/lep/wiki/Behaviour#recipes-unlock)
     * [Gentle-Endermen](https://github.com/mcpmedia/lep/wiki/Behaviour#gentle-enderman)
     * [PvP Heads](https://github.com/mcpmedia/lep/wiki/Behaviour#pvp-heads)
-    * [Statistics](https://github.com/mcpmedia/lep/wiki/statistics)
-    * [Sleep Scaling](https://github.com/mcpmedia/lep/wiki/sleep-scaling)
-    * [Rain Oxidation](https://github.com/mcpmedia/lep/wiki/rain-oxidation)
-    * [Leveled Enchanting](https://github.com/mcpmedia/lep/wiki/leveled-enchanting)
-    * [Villager Regen](https://github.com/mcpmedia/lep/wiki/villager-regen)
-    * [Honest Trading](https://github.com/mcpmedia/lep/wiki/honest-trading)
+    * [Statistics](https://github.com/mcpmedia/lep/wiki/Behaviour#statistics)
+    * [Sleep Scaling](https://github.com/mcpmedia/lep/wiki/Behaviour#sleep-scaling)
+    * [Rain Oxidation](https://github.com/mcpmedia/lep/wiki/Behaviour#rain-oxidation)
+    * [Leveled Enchanting](https://github.com/mcpmedia/lep/wiki/Behaviour#leveled-enchanting)
+    * [Villager Regen](https://github.com/mcpmedia/lep/wiki/Behaviour#villager-regen)
+    * [Honest Trading](https://github.com/mcpmedia/lep/wiki/Behaviour#honest-trading)
 * **[Frequently Asked Questions](https://github.com/mcpmedia/lep/wiki/Frequently-Asked-Questions)**
 * **[Version History](https://github.com/mcpmedia/lep/wiki/Version-History)**

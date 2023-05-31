@@ -233,6 +233,13 @@ Composting of dead-end organic materials.
 `[M] Moss Carpet`
 ## Mini-Crafting
 Implements more recipes into 2×2 format
+### Chain
+```
+[N]
+[N] => [C]
+```
+`[N] Iron Nugget`
+`[C] Chain`
 ```
 [A]         [A]
 [A][A] / [A][A] => [X]

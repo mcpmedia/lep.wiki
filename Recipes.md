@@ -259,24 +259,13 @@ _There shall be a way to compactly store nether wart, while harvesting from the 
 ```
 `[A] Netherrack / Nether Brick`
 `[X] Nether Bricks`
-### Material Blocks
 ```
-[A] <=> 4 × [X]
+[A]               [A]
+[A][A]    /    [A][A] => 8 × [X]
+[A][A][A]   [A][A][A]
 ```
-`[A] Bricks (of variety) / Clay Block / Nether Quartz Block (of variety) / Purpur Block / Prismarine Block (of variety)`
-`[X] Material (of respective variety)`
-### Stairs
-```
-[A] <=> 3 × [X]
-```
-`[A] Bricks Stairs (of variety) / Nether Quartz Stairs (of variety) / Purpur Stairs / Prismarine Stairs (of variety)`
-`[X] Material (of respective variety)`
-### Slabs
-```
-[A] <=> 2 × [X]
-```
-`[A] Bricks Stairs (of variety) / Nether Quartz Stairs (of variety) / Purpur Stairs / Prismarine Stairs (of variety)`
-`[X] Material (of respective variety)`
+`[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety) `
+`[X] Stairs (of respective variety)`
 ### Copper
 ```
 [B] => 9 × [C]
@@ -312,18 +301,12 @@ Implements more recipes into 2×2 format
 ```
 `[N] Iron Nugget`
 `[C] Chain`
+### Slabs
 ```
 [A]         [A]
 [A][A] / [A][A] => [X]
 ```
 `[A] Brick / Nether Brick / Nether Quartz / Popped Chorus Fruit / Prismarine Shard`
-`[X] Stairs (of respective variety)`
-```
-[A]               [A]
-[A][A]    /    [A][A] => 8 × [X]
-[A][A][A]   [A][A][A]
-```
-`[A] Bricks (of variety) / Copper Block (of variety) / Planks (of variety) / Prismarine Block (of variety) / Purpur Block (of variety) / Quartz Block (of variety) / Stone (of variety) `
 `[X] Stairs (of respective variety)`
 ```
 [A]         [A]
@@ -344,6 +327,116 @@ Implements more recipes into 2×2 format
 `[X] Slab (of respective variety)`
 ## Recovery
 Lossy extraction of primary material
+### Saddle
+```
+[A] => 3 × [X]
+```
+`[A] Saddle`
+`[X] Leather`
+
+_Assumed to be made out of leather, can be torn apart for retrieval._
+### Books
+```
+[A] => 3 × [X]
+```
+`[A] Enchanted Book / Book / Book and Quill / Written Book`
+`[X] Paper`
+
+_Can be ripped apart to remove enchantments, losing leather in the process, especially useful for those with curses._
+### Boats
+```
+[A] => 4 × [X]
+```
+`[A] Boat (of variety)`
+`[X] Stick`
+### Armor Stand
+```
+[A] => 2 × [X]
+```
+`[A] Armor Stand`
+`[X] Stick`
+### Cobweb
+```
+[A] => 3 × [X]
+```
+`[A] Cobweb`
+`[X] String`
+### Dead Bush
+```
+[A] => 4 × [X]
+```
+`[A] Dead Bush`
+`[X] Sticks`
+### Vines
+```
+[A] => 2 × [X]
+```
+`[A] Vines / Glow Lichen / Glow Berries`
+`[X] String`
+## Salvaging
+### Horse Armor
+```
+[A] => [X]
+```
+`[A] Horse Armor (of variety)`
+`[X] Material (of respective variety)`
+### Leather Armor
+```
+[A] => [X]
+```
+`[A] Leather Armor (of variety)`
+`[X] Leather`
+### Diamond Armor (Disabled)
+```
+[A] => [X]
+```
+`[A] Diamond Armor (of variety)`
+`[X] Diamond`
+### Nautilus Shell
+```
+[A] => 3 × [X]
+```
+`[A] Nautilus Shell`
+`[X] Bonemeal`
+
+_Seashells, mostly composed of calcium carbonate, shall be a source of the same fertilizer derived from bones._
+### Feather
+```
+[A] => [X]
+```
+`[A] Feather`
+`[X] Bonemeal`
+## Metal Melting
+## Heavy Items
+### Anvils
+```
+[A] =S> [X]
+```
+`[A] Anvil / Damaged Anvil / Very Damaged Anvil`
+`[X] Iron Block`
+## Light Items
+### Cauldrons / Minecarts
+```
+[A] =S> [X]
+```
+`[A] Cauldron / Minecart`
+`[X] Iron Ingot`
+### Armor and Tools
+```
+[A] =S> [X]
+```
+`[A] Iron / Golden / Netherite Armor (of variety)`
+`[X] Ingot (of respective variety)`
+```
+[A] =S> [X]
+```
+`[A] Netherite Tools (of variety)`
+`[X] Netherite Scrap`
+```
+[A] =S> [X]
+```
+`[A] Chainmail Armor (of variety)`
+`[X] Iron Nugget`
 ### Carpets / Layers
 ```
 [C][C][C]

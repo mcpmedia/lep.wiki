@@ -21,6 +21,33 @@ Make things more renewable especially for a multiplayer server.
 `[X] Ender Pearl`
 
 _Could be deactivated once eyes of ender are no longer needed._
+### Chainmail Armor
+```
+[C][C][C]
+[C]   [C] => [H]
+```
+`[C] Chain`
+`[H] Chainmail Helmet`
+```
+[C]   [C]
+[C][C][C] => [P]
+[C][C][C]
+```
+`[C] Chain`
+`[P] Chainmail Chestplate`
+```
+[C][C][C]
+[C]   [C] => [L]
+[C]   [C]
+```
+`[C] Chain`
+`[L] Chainmail Leggings`
+```
+[C]   [C]
+[C]   [C] => [B]
+```
+`[C] Chain`
+`[L] Chainmail Boots`
 ## Balance
 Adjustments for input costs and output amounts
 ### Sticks
@@ -481,33 +508,6 @@ _To be consistent with mossy stone._
 `[A] String`
 `[B] Leather`
 `[X] Bundle`
-### Chainmail
-```
-[C][C][C]
-[C]   [C] => [H]
-```
-`[C] Chain`
-`[H] Chainmail Helmet`
-```
-[C]   [C]
-[C][C][C] => [P]
-[C][C][C]
-```
-`[C] Chain`
-`[P] Chainmail Chestplate`
-```
-[C][C][C]
-[C]   [C] => [L]
-[C]   [C]
-```
-`[C] Chain`
-`[L] Chainmail Leggings`
-```
-[C]   [C]
-[C]   [C] => [B]
-```
-`[C] Chain`
-`[L] Chainmail Boots`
 ### Stripped
 ```
 [A] + [B] => [X]

@@ -3,7 +3,7 @@
     * [Accessibility](https://github.com/mcpmedia/lep/wiki/Recipes#accessibility)
     * [Balance](https://github.com/mcpmedia/lep/wiki/Recipes#balance)
     * [Compacting](https://github.com/mcpmedia/lep/wiki/Recipes#compacting)
-    * [Composting](https://github.com/mcpmedia/lep/wiki/Recipes#composting-temporary)
+    * [Composting](https://github.com/mcpmedia/lep/wiki/Recipes#composting)
     * [Mini-Crafting](https://github.com/mcpmedia/lep/wiki/Recipes#mini-crafting)
     * [Recovery](https://github.com/mcpmedia/lep/wiki/Recipes#recovery)
     * [Redstone](https://github.com/mcpmedia/lep/wiki/Recipes#redstone)

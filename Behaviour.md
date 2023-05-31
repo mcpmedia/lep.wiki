@@ -9,30 +9,28 @@ Wheat crop drops up to 3 wheat scaling with the Fortune enchantment.
 ## Lucky Elytra
 Makes elytra a very rare drop of phantoms scaling with the Looting enchantment.
 ## Eco-Composting
-(Implemented as Recipe) Allows more organic items to be composted.
-## More Mob Heads
+(Compromised as Recipe) Allows more organic items to be composted.
+## Mob Heads
 (From VanillaTweaks) Allow mob heads to drop from mobs scaling with the Looting enchantment.
-## Fast Leaf Decay
+## Leaf Decay
 (From VanillaTweaks) Make leave blocks decay faster when allowed to.
 ## Silence Mobs
-(From VanillaTweaks) Mute mobs by naming them "Mute". (Not Implemented Yet)
-## Unlock All Recipes
+(Compromised with VanillaTweaks) Mute mobs by naming them "Mute". (Not Implemented Yet)
+## Recipes Unlock
 (From VanillaTweaks) Make all recipes visible to all players.
-## Anti-Enderman Grief
+## Gentle-Enderman
 Only allow endermen to pick up trivial blocks.
-## Player Head Drops
-(From VanillaTweaks) Allow player heads to be dropped scaling with the Looting enchantment. (Not Implemented Yet)
-## Track Raw Statistics
-(From VanillaTweaks)
-## Track Statistics
-(From VanillaTweaks)
-## Multiplayer Sleep
-(From VanillaTweaks) Allows night fast-forwarding the more players are sleeping. (Not Implemented Yet)
+## PvP Heads
+(Compromised with VanillaTweaks) Allow player heads to be dropped scaling with the Looting enchantment.
+## Statistics
+(From VanillaTweaks) Records game and player statistics.
+## Sleep Scaling
+(Compromised with VanillaTweaks) Allows night fast-forwarding the more players are sleeping.
 ## Rain Oxidation
 (Not Implemented Yet) Allows copper to oxidize 4 times faster when it is raining.
-## Integrated Enchantments
+## Leveled Enchanting
 (Not Implemented Yet) Removes the repair cost feature and takes off 10 levels per enchantment.
 ## Villager Regen
 (Not Implemented Yet) Allows villagers to consume food from inventory to heal up.
-## Non-Manipulative Trading
+## Honest Trading
 (Not Implemented Yet) Disallows villagers to drop their prices below 75% of original.

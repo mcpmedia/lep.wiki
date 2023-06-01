@@ -48,6 +48,15 @@ _Could be deactivated once eyes of ender are no longer needed._
 ```
 `[C] Chain`
 `[L] Chainmail Boots`
+### Honey
+```
+   [S]   
+[S][G][S] <=> [H]
+   [S]   
+```
+`[S] Sugar`
+`[G] Glass Bottle`
+`[H] Honey Bottle`
 ## Balance
 Adjustments for input costs and output amounts
 ### Sticks

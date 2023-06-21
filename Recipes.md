@@ -536,6 +536,14 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 ```
 `[A] Dispenser`
 `[X] Dropper`
+### TNT
+```
+[G][S]   [S][G]   
+[S][G] / [G][S] => [T]  
+```
+`[S] Sand / Red Sand`
+`[G] Gunpowder`
+`[T] TNT`
 ## Simplification
 Eliminates unnecessary complications
 ### Netherite Ingot

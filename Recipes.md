@@ -536,6 +536,13 @@ _A redstone torch shall be involved in the making of a toggleable permanent sign
 ```
 `[A] Dispenser`
 `[X] Dropper`
+### Redstone Lamp
+```
+[R] + [G] => [L]  
+```
+`[R] Redstone`
+`[G] Glowstone`
+`[L] Redstone Lamp`
 ### TNT
 ```
 [G][S]   [S][G]   
